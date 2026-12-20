@@ -59,7 +59,6 @@
       ],
       "underOneExact": 0,
       "sameCalendarYearDeaths": 3,
-      "underFiveReported": 3,
       "knownBirthDeathYears": 9,
       "documentedDeathCauses": 0,
       "marriageAge": null,
@@ -109,7 +108,9 @@
       ],
       "sourceId": "A-0002",
       "status": "family",
-      "notes": "Число указанных детей, не доказанная полная рождаемость. Смерти в год рождения означают возраст менее года при условии верности годов и живорождения. Возраст по годам дан диапазоном."
+      "notes": "В схеме указаны 11 детей. Другие рождения могли остаться незаписанными. Трое детей умерли в год рождения. Если годы верны, каждому было меньше года. Точных дат нет.",
+      "underOneReported": 3,
+      "ageOneToFourReported": 0
     },
     {
       "familyId": "family-8",
@@ -159,7 +160,6 @@
       ],
       "underOneExact": 1,
       "sameCalendarYearDeaths": 0,
-      "underFiveReported": 2,
       "knownBirthDeathYears": 3,
       "documentedDeathCauses": 0,
       "marriageAge": null,
@@ -182,7 +182,9 @@
       ],
       "sourceId": "A-0002",
       "status": "family",
-      "notes": "Число указанных детей, не доказанная полная рождаемость. Смерти в год рождения означают возраст менее года при условии верности годов и живорождения. Возраст по годам дан диапазоном."
+      "notes": "В схеме указаны 6 детей. Другие рождения могли остаться незаписанными. Римма прожила 207 дней, Виталий — 650 дней. Возраст рассчитан по датам семейной схемы.",
+      "underOneReported": 1,
+      "ageOneToFourReported": 1
     }
   ],
   "regionalInfantMortality": [
