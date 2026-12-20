@@ -375,6 +375,496 @@
       "status": "lead-only",
       "evidenceStatus": null,
       "notes": "Больница, прежняя находка в отчёте."
+    },
+    {
+      "id": "reform61",
+      "title": "Президентская библиотека. Крестьянская реформа 1861 года",
+      "url": "https://www.prlib.ru/news/2090443",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "state66",
+      "title": "Сборник постановлений по выдаче государственным крестьянам владенных записей, 1867",
+      "url": "https://www.prlib.ru/node/443043",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "stolypin",
+      "title": "Президентская библиотека. Началась аграрная реформа Столыпина",
+      "url": "https://www.prlib.ru/history/619744",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "famine91",
+      "title": "Самарская областная библиотека. Земские материалы по продовольствию",
+      "url": "https://libsmr.ru/ellib/collection/25F67BD2-138E-4488-9E72-C7704D30BF8F",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "region05",
+      "title": "Исторический бюллетень, 2024. Крестьянский вопрос и реформы Оренбуржья",
+      "url": "https://hb-journal.ru/wp-content/uploads/2024/03/istor.-bjul.-tom-7-2-2024.pdf#page=148",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "abdulino",
+      "title": "Абдулинский историко-краеведческий музей. История города",
+      "url": "https://xn----7sbdmglfajdfksj4d2aj.xn--p1ai/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0/",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "gwar",
+      "title": "Портал «Памяти героев Великой войны 1914–1918»",
+      "url": "https://gwar.mil.ru/",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "famine21",
+      "title": "Библиотека Самарской области. Бугурусланский уезд в голодные 1921–1922 годы",
+      "url": "https://libsmr.ru/search/?search=+%D0%91%D1%83%D0%B3%D1%83%D1%80%D1%83%D1%81%D0%BB%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9+%D1%83%D0%B5%D0%B7%D0%B4",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "famine33",
+      "title": "Хисамутдинова, Ажигулова. Численность и состав сельского населения Оренбургского края в 1930-е гг.",
+      "url": "https://vestospu.ru/archive/2014/articles/17_9_2014.pdf",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "famine33stat",
+      "title": "Назаренко, Башкин. Региональная рождаемость и смертность в период голода 1932–1933",
+      "url": "https://snv63.ru/2309-4370/article/view/104916/en_US",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "passport32",
+      "title": "Президентская библиотека. В СССР введена паспортная система",
+      "url": "https://www.prlib.ru/history/619849",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "passport74",
+      "title": "Постановление СМ СССР №677 от 28.08.1974 о паспортной системе",
+      "url": "https://base.garant.ru/4001793/",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "kolkhoz35",
+      "title": "Примерный устав сельскохозяйственной артели от 17.02.1935",
+      "url": "https://wki.istmat.org/files/uploads/52581/ustav.pdf",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "labor42",
+      "title": "Безнин, Димони. Аграрный строй России 1930–1980-х годов, трудодни",
+      "url": "https://inecon.org/docs/2016/HWE_2015_4.pdf#page=144",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "pension64",
+      "title": "Закон СССР от 15.07.1964 о пенсиях и пособиях членам колхозов",
+      "url": "https://lawrussia.ru/texts/legal_346/doc346a747x930.htm",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "repression",
+      "title": "Книга памяти жертв политических репрессий Оренбургской области",
+      "url": "https://vakonda.ru/stat/knigpam/kniga_pamyati_zhertv_polit_repressiy.pdf",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "wwii",
+      "title": "ОГАОО. Нефронтовые будни Оренбуржья, 1941–1945",
+      "url": "https://orenlib.ru/newbook/kraevedenie/a-2223.html",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "miron",
+      "title": "ЦАМО, донесение Абдулинского РВК № 92191 от 21.11.1946",
+      "url": "https://obd-memorial.ru/html/info.htm?id=58626897",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "demography",
+      "title": "Демоскоп Weekly. Естественное движение населения регионов РСФСР, 1937–1990",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "demographyEarly",
+      "title": "Демоскоп Weekly. Естественное движение населения регионов РСФСР, 1927–1936",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1927.php",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "dynamics",
+      "title": "Кузнецова, Середкина. Младенческая смертность в регионах России в 1927–2022 гг.",
+      "url": "https://demreview.hse.ru/article/download/38793/31250",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "y1990",
+      "title": "Российский статистический ежегодник 2002. Таблица 5.21",
+      "url": "https://istmat.org/files/uploads/43527/rossiyskiy_statisticheskiy_ezhegodnik_2002.pdf#page=117",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "maternal44",
+      "title": "Указ Президиума ВС СССР от 8.07.1944. Помощь матерям и награды",
+      "url": "https://dokipedia.ru/document/5288316?pid=39",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "abortion36",
+      "title": "Постановление ЦИК СССР №65, СНК СССР №1134 от 27.06.1936",
+      "url": "https://meganorm.ru/mega_doc/dop1/52/postanovlenie_tsik_sssr_ot_13_01_1937_ob_utverzhdenii/0/postanovlenie_tsik_sssr_N_65_snk_sssr_N_1134_ot_27_06_1936_o.html",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "abortion55",
+      "title": "Указ Президиума ВС СССР от 23.11.1955 об отмене запрещения абортов",
+      "url": "https://e-ecolog.ru/docs/vpFZ_IjiayCYGzhQrRvRB",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "medical",
+      "title": "Е. Леонтьева. Профилактика инфекционных заболеваний в 1950–1960-е гг. на Южном Урале",
+      "url": "https://www.echovek.ru/ru/article/e-leonteva-rabota-organov-zdravoohraneniya-po-profilaktike-infekcionnyh-zabolevaniy-v-1950",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "school",
+      "title": "История Нижнекурмейской школы",
+      "url": "https://mbounkurmeiy.ucoz.net/",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "settlement1910",
+      "title": "Список населённых мест Самарской губернии, 1910, №2279, Емантаевская волость",
+      "url": "https://istmat.org/files/uploads/59897/spisok_naselyonnyh_mest_samarskoy_gubernii_1910.pdf#page=173",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "rev1858",
+      "title": "Ревизские сказки Нижнего Курмея 1858 года, указатель",
+      "url": "https://nashipredki.com/document/revizskie-skazki-za-1858-god-derevnya-nizhnie-kurmei-121025",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "house1901",
+      "title": "ЦГАСО, ф.5 оп.24, земские подворные карточки, Бугурусланский уезд",
+      "url": "https://inv.velikie.org/doc/did2360/page2.htm",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "metrics",
+      "title": "Метрическая книга 1903 г., Ф-389 оп.2 д.131, скан 26",
+      "url": "https://ya.ru/archive/catalog/824702a3-4109-4b0c-afe3-52df315ea6f9/26",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "household",
+      "title": "Муниципальный архив Абдулино. Похозяйственная книга Нижнего Курмея 1949–1951",
+      "url": "https://aoo.orb.ru/archives/abd/documents/291325854",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "kolkhoz",
+      "title": "Муниципальный архив Абдулино. Колхоз «Дружба», Ф.85 оп.2",
+      "url": "https://aoo.orb.ru/archives/abd/inventories/291057291",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "schoolarchive",
+      "title": "Муниципальный архив Абдулино, Ф.76 — образование",
+      "url": "https://aoo.orb.ru/archives/abd/stocks/291030573",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "hospital",
+      "title": "Муниципальный архив Абдулино, Ф.93 — районная больница",
+      "url": "https://aoo.orb.ru/archives/abd/stocks/291031799",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "tomsk",
+      "title": "Сводный список членов Сибирской областной думы, одноимённый Павел Михайлов",
+      "url": "https://nkvd.tomsk.ru/content/editor/SPISKI/SibirskiRegion/SPISOK-chl-SOD-alfavit.pdf#page=5",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "statsRegion",
+      "title": "Оренбургстат. История статистики региона",
+      "url": "https://56.rosstat.gov.ru/history",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "zemstvo",
+      "title": "Самарская областная библиотека. Материалы земской статистики",
+      "url": "https://libsmr.ru/search/?search=+%D0%91%D1%83%D0%B3%D1%83%D1%80%D1%83%D1%81%D0%BB%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9+%D1%83%D0%B5%D0%B7%D0%B4",
+      "checkedAt": "2026-12-20",
+      "status": "reviewed",
+      "type": "historical source or catalogue",
+      "evidenceStatus": "context",
+      "notes": "Исторический или каталожный источник. Применимость к конкретному родственнику требует самостоятельного утверждения."
+    },
+    {
+      "id": "dem-1935",
+      "title": "Демоскоп Weekly, Оренбургская область, 1935",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1927.php?year=1935",
+      "archiveReference": "РГАЭ ф.1562 оп.326 д.83 л.52; ГАРФ ф.А-374 оп.32с д.50 л.10",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1936",
+      "title": "Демоскоп Weekly, Оренбургская область, 1936",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1927.php?year=1936",
+      "archiveReference": "РГАЭ ф.1562 оп.329 д.111 л.7",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1937",
+      "title": "Демоскоп Weekly, Оренбургская область, 1937",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1937",
+      "archiveReference": "ГАРФ ф.А-374 оп.38 д.2511 л.247",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1939",
+      "title": "Демоскоп Weekly, Оренбургская область, 1939",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1939",
+      "archiveReference": "ГАРФ ф.А-374 оп.23 д.456 л.57",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1947",
+      "title": "Демоскоп Weekly, Оренбургская область, 1947",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1947",
+      "archiveReference": "РГАЭ ф.1562 оп.329 д.2648 л.206",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1961",
+      "title": "Демоскоп Weekly, Оренбургская область, 1961",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1961",
+      "archiveReference": "РГАЭ ф.1562 оп.27 д.1172 л.13",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1962",
+      "title": "Демоскоп Weekly, Оренбургская область, 1962",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1962",
+      "archiveReference": "РГАЭ ф.1562 оп.27 д.1313 л.13",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1963",
+      "title": "Демоскоп Weekly, Оренбургская область, 1963",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1963",
+      "archiveReference": "РГАЭ ф.1562 оп.27 д.1447 л.12",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1964",
+      "title": "Демоскоп Weekly, Оренбургская область, 1964",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1964",
+      "archiveReference": "РГАЭ ф.1562 оп.37 д.2615 л.13",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "dem-1974",
+      "title": "Демоскоп Weekly, Оренбургская область, 1974",
+      "url": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1974",
+      "archiveReference": "РГАЭ ф.1562 оп.55 д.1882 л.14",
+      "checkedAt": "2026-12-20",
+      "type": "published archival statistical table",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
     }
   ]
 }
