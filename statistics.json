@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "families": [
+    {
+      "familyId": "family-5",
+      "name": "Лаврентий и Наталья",
+      "children": 11,
+      "yearsOfBirth": [
+        1927,
+        1928,
+        1931,
+        1933,
+        1936,
+        1938,
+        1939,
+        1941,
+        1946,
+        1948,
+        1951
+      ],
+      "birthYearCoverage": 11,
+      "firstBirthYear": 1927,
+      "lastBirthYear": 1951,
+      "intervalsInCalendarYears": [
+        1,
+        3,
+        2,
+        3,
+        2,
+        1,
+        2,
+        5,
+        2,
+        3
+      ],
+      "parentAges": [
+        {
+          "name": "Ермолаев Лаврентий Фёдорович",
+          "firstBirthAgeRange": [
+            23,
+            24
+          ],
+          "lastBirthAgeRange": [
+            47,
+            48
+          ]
+        },
+        {
+          "name": "Михайлова Наталья Павловна",
+          "firstBirthAgeRange": [
+            21,
+            22
+          ],
+          "lastBirthAgeRange": [
+            45,
+            46
+          ]
+        }
+      ],
+      "underOneExact": 0,
+      "sameCalendarYearDeaths": 3,
+      "underFiveReported": 3,
+      "knownBirthDeathYears": 9,
+      "documentedDeathCauses": 0,
+      "marriageAge": null,
+      "childDeathAges": [
+        {
+          "personId": "person-12",
+          "ageRange": [
+            68,
+            69
+          ]
+        },
+        {
+          "personId": "person-13",
+          "ageRange": [
+            61,
+            62
+          ]
+        },
+        {
+          "personId": "person-14",
+          "ageRange": [
+            78,
+            79
+          ]
+        },
+        {
+          "personId": "person-16",
+          "ageRange": [
+            68,
+            69
+          ]
+        },
+        {
+          "personId": "person-17",
+          "ageRange": [
+            65,
+            66
+          ]
+        },
+        {
+          "personId": "person-19",
+          "ageRange": [
+            66,
+            67
+          ]
+        }
+      ],
+      "sourceId": "A-0002",
+      "status": "family",
+      "notes": "Число указанных детей, не доказанная полная рождаемость. Смерти в год рождения означают возраст менее года при условии верности годов и живорождения. Возраст по годам дан диапазоном."
+    },
+    {
+      "familyId": "family-8",
+      "name": "Любовь и Валерий",
+      "children": 6,
+      "yearsOfBirth": [
+        1961,
+        1963,
+        1965,
+        1967,
+        1969,
+        1974
+      ],
+      "birthYearCoverage": 6,
+      "firstBirthYear": 1961,
+      "lastBirthYear": 1974,
+      "intervalsInCalendarYears": [
+        2,
+        2,
+        2,
+        2,
+        5
+      ],
+      "parentAges": [
+        {
+          "name": "Ермолаева Любовь Лаврентьевна",
+          "firstBirthAgeRange": [
+            22,
+            23
+          ],
+          "lastBirthAgeRange": [
+            35,
+            36
+          ]
+        },
+        {
+          "name": "Егоров Валерий Тарасович",
+          "firstBirthAgeRange": [
+            20,
+            21
+          ],
+          "lastBirthAgeRange": [
+            33,
+            34
+          ]
+        }
+      ],
+      "underOneExact": 1,
+      "sameCalendarYearDeaths": 0,
+      "underFiveReported": 2,
+      "knownBirthDeathYears": 3,
+      "documentedDeathCauses": 0,
+      "marriageAge": null,
+      "childDeathAges": [
+        {
+          "personId": "person-24",
+          "age": 0,
+          "days": 207
+        },
+        {
+          "personId": "person-25",
+          "age": 1,
+          "days": 650
+        },
+        {
+          "personId": "person-29",
+          "age": 51,
+          "days": 18735
+        }
+      ],
+      "sourceId": "A-0002",
+      "status": "family",
+      "notes": "Число указанных детей, не доказанная полная рождаемость. Смерти в год рождения означают возраст менее года при условии верности годов и живорождения. Возраст по годам дан диапазоном."
+    }
+  ],
+  "regionalInfantMortality": [
+    {
+      "year": 1935,
+      "region": "Оренбургская область",
+      "births": 57838,
+      "infantDeaths": 7955,
+      "ratioPer1000": 137.5,
+      "ruralBirths": 48878,
+      "ruralInfantDeaths": 6027,
+      "ruralRatioPer1000": 123.3,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1927.php?year=1935",
+      "archiveReference": "РГАЭ ф.1562 оп.326 д.83 л.52; ГАРФ ф.А-374 оп.32с д.50 л.10",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1936,
+      "region": "Оренбургская область",
+      "births": 73959,
+      "infantDeaths": 14143,
+      "ratioPer1000": 191.2,
+      "ruralBirths": 61737,
+      "ruralInfantDeaths": 11312,
+      "ruralRatioPer1000": 183.2,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1927.php?year=1936",
+      "archiveReference": "РГАЭ ф.1562 оп.329 д.111 л.7",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1937,
+      "region": "Оренбургская область (Чкаловская в таблицах 1937–1947)",
+      "births": 76499,
+      "infantDeaths": 12980,
+      "ratioPer1000": 169.7,
+      "ruralBirths": 60935,
+      "ruralInfantDeaths": 9756,
+      "ruralRatioPer1000": 160.1,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1937",
+      "archiveReference": "ГАРФ ф.А-374 оп.38 д.2511 л.247",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1939,
+      "region": "Оренбургская область (Чкаловская в таблицах 1937–1947)",
+      "births": 76599,
+      "infantDeaths": 12696,
+      "ratioPer1000": 165.7,
+      "ruralBirths": 61857,
+      "ruralInfantDeaths": 9789,
+      "ruralRatioPer1000": 158.3,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1939",
+      "archiveReference": "ГАРФ ф.А-374 оп.23 д.456 л.57",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1947,
+      "region": "Оренбургская область (Чкаловская в таблицах 1937–1947)",
+      "births": 48384,
+      "infantDeaths": 4974,
+      "ratioPer1000": 102.8,
+      "ruralBirths": 29029,
+      "ruralInfantDeaths": 2415,
+      "ruralRatioPer1000": 83.2,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1947",
+      "archiveReference": "РГАЭ ф.1562 оп.329 д.2648 л.206",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1961,
+      "region": "Оренбургская область",
+      "births": 51027,
+      "infantDeaths": 1758,
+      "ratioPer1000": 34.5,
+      "ruralBirths": 30564,
+      "ruralInfantDeaths": 1019,
+      "ruralRatioPer1000": 33.3,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1961",
+      "archiveReference": "РГАЭ ф.1562 оп.27 д.1172 л.13",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1962,
+      "region": "Оренбургская область",
+      "births": 48363,
+      "infantDeaths": 1546,
+      "ratioPer1000": 32.0,
+      "ruralBirths": 28175,
+      "ruralInfantDeaths": 887,
+      "ruralRatioPer1000": 31.5,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1962",
+      "archiveReference": "РГАЭ ф.1562 оп.27 д.1313 л.13",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1963,
+      "region": "Оренбургская область",
+      "births": 45560,
+      "infantDeaths": 1508,
+      "ratioPer1000": 33.1,
+      "ruralBirths": 26909,
+      "ruralInfantDeaths": 837,
+      "ruralRatioPer1000": 31.1,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1963",
+      "archiveReference": "РГАЭ ф.1562 оп.27 д.1447 л.12",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1964,
+      "region": "Оренбургская область",
+      "births": 41411,
+      "infantDeaths": 1236,
+      "ratioPer1000": 29.8,
+      "ruralBirths": 24188,
+      "ruralInfantDeaths": 649,
+      "ruralRatioPer1000": 26.8,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1964",
+      "archiveReference": "РГАЭ ф.1562 оп.37 д.2615 л.13",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    },
+    {
+      "year": 1974,
+      "region": "Оренбургская область",
+      "births": 33761,
+      "infantDeaths": 727,
+      "ratioPer1000": 21.5,
+      "ruralBirths": 14346,
+      "ruralInfantDeaths": 297,
+      "ruralRatioPer1000": 20.7,
+      "source": "https://www.demoscope.ru/weekly/ssp/rus_ed_1935.php?year=1974",
+      "archiveReference": "РГАЭ ф.1562 оп.55 д.1882 л.14",
+      "status": "secondary",
+      "definition": "Умершие до одного года в календарном году / родившиеся живыми за этот же календарный год × 1000. Приближённый годовой показатель, не когортная вероятность."
+    }
+  ],
+  "otherRegional": [
+    {
+      "year": 1970,
+      "births": 32045,
+      "deaths": 16259,
+      "naturalIncrease": 15786,
+      "birthRate": 15.6,
+      "deathRate": 7.9
+    },
+    {
+      "year": 1990,
+      "births": 33311,
+      "deaths": 20933,
+      "naturalIncrease": 12378,
+      "birthRate": 15.2,
+      "deathRate": 9.6
+    },
+    {
+      "year": 1995,
+      "births": 22833,
+      "deaths": 30033,
+      "naturalIncrease": -7200,
+      "birthRate": 10.3,
+      "deathRate": 13.5
+    },
+    {
+      "year": 2000,
+      "births": 21475,
+      "deaths": 31755,
+      "naturalIncrease": -10280,
+      "birthRate": 9.7,
+      "deathRate": 14.3
+    }
+  ],
+  "otherRegionalSource": "https://istmat.org/files/uploads/43527/rossiyskiy_statisticheskiy_ezhegodnik_2002.pdf#page=117",
+  "limitations": "Малая семейная выборка. Областные числа — периодные; семейные доли — когортные среди указанных детей. Сопоставление только описательное, советские критерии регистрации и границы менялись. В 1933 региональный ряд доступен в составе Средне-Волжского края; не включён в сравнимый ряд области. Возраст брака, образование, гражданские профессии и медицина пока неизвестны."
+}
