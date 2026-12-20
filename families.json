@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "families": [
+    {
+      "id": "family-1",
+      "partnerIds": [
+        "person-0",
+        "person-1"
+      ],
+      "childIds": [
+        "person-4"
+      ],
+      "status": "family"
+    },
+    {
+      "id": "family-2",
+      "partnerIds": [
+        "person-2",
+        "person-3"
+      ],
+      "childIds": [
+        "person-6"
+      ],
+      "status": "family"
+    },
+    {
+      "id": "family-3",
+      "partnerIds": [
+        "person-4",
+        "person-5"
+      ],
+      "childIds": [
+        "person-8"
+      ],
+      "status": "family"
+    },
+    {
+      "id": "family-4",
+      "partnerIds": [
+        "person-6",
+        "person-7"
+      ],
+      "childIds": [
+        "person-9"
+      ],
+      "status": "family"
+    },
+    {
+      "id": "family-5",
+      "partnerIds": [
+        "person-8",
+        "person-9"
+      ],
+      "childIds": [
+        "person-11",
+        "person-12",
+        "person-13",
+        "person-14",
+        "person-36",
+        "person-15",
+        "person-16",
+        "person-17",
+        "person-18",
+        "person-19",
+        "person-20"
+      ],
+      "status": "family"
+    },
+    {
+      "id": "family-6",
+      "partnerIds": [
+        "person-38",
+        "person-39"
+      ],
+      "childIds": [
+        "person-21",
+        "person-40",
+        "person-41",
+        "person-42",
+        "person-43",
+        "person-44",
+        "person-45",
+        "person-46"
+      ],
+      "status": "family"
+    },
+    {
+      "id": "family-7",
+      "partnerIds": [
+        "person-10"
+      ],
+      "childIds": [
+        "person-22"
+      ],
+      "status": "hypothesis"
+    },
+    {
+      "id": "family-8",
+      "partnerIds": [
+        "person-20",
+        "person-21"
+      ],
+      "childIds": [
+        "person-24",
+        "person-25",
+        "person-26",
+        "person-27",
+        "person-28",
+        "person-29"
+      ],
+      "status": "family"
+    },
+    {
+      "id": "family-9",
+      "partnerIds": [
+        "person-22",
+        "person-23"
+      ],
+      "childIds": [
+        "person-30",
+        "person-37",
+        "person-31",
+        "person-32",
+        "person-33"
+      ],
+      "status": "family"
+    },
+    {
+      "id": "family-10",
+      "partnerIds": [
+        "person-29",
+        "person-30"
+      ],
+      "childIds": [
+        "person-34",
+        "person-35"
+      ],
+      "status": "family"
+    }
+  ]
+}

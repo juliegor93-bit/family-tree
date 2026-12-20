@@ -1,14 +1,14 @@
 # Предлагаемая структура данных, версия 1
 
-Модульная модель для GitHub Pages. В P0 это проект схемы, данные ещё не мигрировали. Полные исходные материалы остаются в локальном деле; в открытом репозитории размещаются согласованные к публикации записи.
+Модульная модель для GitHub Pages. Первичная миграция реализована: persons.json, families.json, events.json, places.json, statistics.json, research-topics.json и SOURCES.json лежат в корне страницы для совместимости с GitHub Pages; офлайн-копия генерируется автоматически. Структура в таблице — целевой формат более глубокого исследования, миграция claimIds и отдельных персональных событий ещё предстоит. Полные исходные материалы остаются в локальном деле; в открытом репозитории размещаются согласованные к публикации записи.
 
 | Файл | Поля и связи |
 |---|---|
-| `data/persons.json` | `id`, `names[]` (оригинал, варианты, тип фамилии), `sex`, `livingStatus`, `birth`, `death`, `residences[]`, `occupation[]`, `education[]`, `literacy`, `estate`, `ethnicity`, `language`, `religion`, `service[]`, `employment[]`, `property[]`, `awards[]`, `memories[]`, `claimIds[]`, `questionIds[]`. Причина смерти входит в `death` отдельным утверждением. |
-| `data/families.json` | `id`, `partnerIds[]`, `childIds[]`, `unionEvents[]` (брак, расторжение), `claimIds[]`; семейная связь имеет свой статус и источник. Число детей вычисляется из зафиксированных связей, полнота отдельным полем. |
-| `data/events.json` | `id`, `title`, `dateRange`, `category`, `placeIds[]`, `description`, `regionalContext`, `personLinks[]` (персональный факт/возможная связь/лицо жило в период), `claimIds[]`, `sourceIds[]`, `questionIds[]`. |
-| `data/places.json` | `id`, `names[]`, `coordinates` (точность), `jurisdictions[]` с периодом, `populationSeries[]`, `infrastructure[]`, `sourceIds[]`. Место проживания человека — отдельная датированная связь, а не автоматическое следствие ссылки на место. |
-| `data/statistics.json` | `id`, `metric`, `value`, `unit`, `numerator`, `denominator`, `sampleSize`, `coverage`, `period`, `placeId`, `population`, `definition`, `sourceIds[]`, `uncertainty`. Семейная статистика вычисляется, региональные данные имеют явную географию и период. |
+| `persons.json` | `id`, `names[]` (оригинал, варианты, тип фамилии), `sex`, `livingStatus`, `birth`, `death`, `residences[]`, `occupation[]`, `education[]`, `literacy`, `estate`, `ethnicity`, `language`, `religion`, `service[]`, `employment[]`, `property[]`, `awards[]`, `memories[]`, `claimIds[]`, `questionIds[]`. Причина смерти входит в `death` отдельным утверждением. |
+| `families.json` | `id`, `partnerIds[]`, `childIds[]`, `unionEvents[]` (брак, расторжение), `claimIds[]`; семейная связь имеет свой статус и источник. Число детей вычисляется из зафиксированных связей, полнота отдельным полем. |
+| `events.json` | `id`, `title`, `dateRange`, `category`, `placeIds[]`, `description`, `regionalContext`, `personLinks[]` (персональный факт/возможная связь/лицо жило в период), `claimIds[]`, `sourceIds[]`, `questionIds[]`. |
+| `places.json` | `id`, `names[]`, `coordinates` (точность), `jurisdictions[]` с периодом, `populationSeries[]`, `infrastructure[]`, `sourceIds[]`. Место проживания человека — отдельная датированная связь, а не автоматическое следствие ссылки на место. |
+| `statistics.json` | `id`, `metric`, `value`, `unit`, `numerator`, `denominator`, `sampleSize`, `coverage`, `period`, `placeId`, `population`, `definition`, `sourceIds[]`, `uncertainty`. Семейная статистика вычисляется, региональные данные имеют явную географию и период. |
 | `SOURCES.json` | `id`, `title`, `authorOrOrganization`, `documentDate`, `url`, `archiveReference`, `pageOrFrame`, `checkedAt`, `type`, `availability`, `status`, `notes`. Оригинальные цитаты и изображения размещать только если разрешено. |
 | `data/claims.json` | `id`, `subjectId`, `field`, `value`, `originalText`, `dateRange`, `status`, `sourceIds[]`, `contradicts[]`, `rationale`, `nextAction`. Сохранять несколько несовместимых утверждений одновременно. |
 
