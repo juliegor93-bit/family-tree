@@ -1,7 +1,7 @@
 'use strict';
 const get=id=>document.getElementById(id);
 const familyEsc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=20261220-2');if(!result.ok)throw Error(name);return result.json();}
+async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=20261220-4');if(!result.ok)throw Error(name);return result.json();}
 async function buildTree(){
  const [personData,familyData]=await Promise.all([treeLoad('persons.json'),treeLoad('families.json')]);
  const people=personData.persons,families=familyData.families,byId=new Map(people.map(person=>[person.id,person]));

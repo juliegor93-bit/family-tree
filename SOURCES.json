@@ -865,6 +865,36 @@
       "status": "reviewed",
       "evidenceStatus": "secondary",
       "notes": "Число живорождений и смертей до 1 года, оба пола, в том числе сельское население."
+    },
+    {
+      "id": "A-0020",
+      "title": "Юлия уточнила девичью фамилию бабушки Елизаветы",
+      "authorOrOrganization": "Юлия Егорова",
+      "documentDate": "2026-12-20",
+      "url": null,
+      "archiveReference": null,
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-20",
+      "type": "testimony",
+      "availability": "семейное сообщение",
+      "status": "reviewed",
+      "evidenceStatus": "family",
+      "notes": "Девичья фамилия — Тихонова. Прежняя фамилия Ермолаева была ошибочным семейным сообщением. Год рождения и фамилия после брака неизвестны."
+    },
+    {
+      "id": "A-0021",
+      "title": "Юлия уточнила дату смерти Риммы Егоровой",
+      "authorOrOrganization": "Юлия Егорова",
+      "documentDate": "2026-12-20",
+      "url": null,
+      "archiveReference": null,
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-20",
+      "type": "testimony",
+      "availability": "семейное сообщение",
+      "status": "reviewed",
+      "evidenceStatus": "family",
+      "notes": "Дата смерти 07.03.1962. В первоначальной схеме указано 07.07.1962. Требуется сверка с актом смерти."
     }
   ]
 }

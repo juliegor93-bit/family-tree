@@ -167,7 +167,7 @@
         {
           "personId": "person-24",
           "age": 0,
-          "days": 207
+          "days": 85
         },
         {
           "personId": "person-25",
@@ -182,9 +182,13 @@
       ],
       "sourceId": "A-0002",
       "status": "family",
-      "notes": "В схеме указаны 6 детей. Другие рождения могли остаться незаписанными. Римма прожила 207 дней, Виталий — 650 дней. Возраст рассчитан по датам семейной схемы.",
+      "notes": "В схеме указаны 6 детей. Другие рождения могли остаться незаписанными. Римма прожила 85 дней по уточнённой дате смерти, Виталий — 650 дней по семейной схеме.",
       "underOneReported": 1,
-      "ageOneToFourReported": 1
+      "ageOneToFourReported": 1,
+      "sourceIds": [
+        "A-0002",
+        "A-0021"
+      ]
     }
   ],
   "regionalInfantMortality": [
@@ -445,19 +449,21 @@
         "children": 6,
         "basis": "list",
         "sourceIds": [
-          "A-0002"
+          "A-0002",
+          "A-0021"
         ],
         "personId": "person-20",
         "earlyDeaths": "1 до года, 1 в 1–4 года"
       },
       {
         "generation": 2,
-        "name": "Ермолаева Елизавета Фёдоровна",
+        "name": "Тихонова Елизавета Фёдоровна",
         "relation": "бабушка",
         "children": 5,
         "basis": "list",
         "sourceIds": [
-          "A-0018"
+          "A-0018",
+          "A-0020"
         ],
         "personId": "person-23"
       },
@@ -690,10 +696,11 @@
         "children": 0,
         "basis": "child",
         "sourceIds": [
-          "A-0002"
+          "A-0002",
+          "A-0021"
         ],
         "personId": "person-24",
-        "note": "Умерла в 207 дней."
+        "note": "Умерла в 85 дней по уточнению Юлии."
       },
       {
         "generation": 1,
