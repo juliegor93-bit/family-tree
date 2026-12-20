@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "places": [
+    {
+      "id": "lower-kurmey",
+      "name": "Нижний Курмей",
+      "aliases": [
+        "Нижние Курмеи",
+        "Нижній Курмей",
+        "Кăрми"
+      ],
+      "coords": [
+        53.5101,
+        53.9287
+      ],
+      "coordinatePrecision": "приблизительный центр населённого пункта",
+      "coordinateSource": "https://www.komandirovka.ru/cities/nizhnijj_kurmejj_oren._obl./",
+      "jurisdictions": [
+        {
+          "period": "1851–1917",
+          "name": "Самарская губерния, Бугурусланский уезд; Емантаевская волость подтверждена на 1910 год"
+        },
+        {
+          "period": "1928–1934",
+          "name": "Средне-Волжская административная единица; точные районные границы требуют сверки"
+        },
+        {
+          "period": "1934–1938",
+          "name": "Оренбургская область"
+        },
+        {
+          "period": "1938–1957",
+          "name": "Чкаловская область"
+        },
+        {
+          "period": "1957–н.в.",
+          "name": "Оренбургская область, Абдулинский район/округ"
+        }
+      ],
+      "population": [
+        {
+          "year": 1870,
+          "value": 708,
+          "source": "https://chuvenc.ru/filter_from_MainTable_/%D0%9D?page=21"
+        },
+        {
+          "year": 1889,
+          "value": 843,
+          "source": "https://chuvenc.ru/filter_from_MainTable_/%D0%9D?page=21"
+        },
+        {
+          "year": 1902,
+          "value": 842,
+          "source": "https://chuvenc.ru/filter_from_MainTable_/%D0%9D?page=21"
+        },
+        {
+          "year": 1910,
+          "value": 1157,
+          "source": "https://istmat.org/files/uploads/59897/spisok_naselyonnyh_mest_samarskoy_gubernii_1910.pdf#page=173",
+          "households": 193,
+          "male": 591,
+          "female": 566
+        },
+        {
+          "year": 1926,
+          "value": 1042,
+          "source": "https://chuvenc.ru/filter_from_MainTable_/%D0%9D?page=21"
+        },
+        {
+          "year": 2002,
+          "value": 467,
+          "source": "https://chuvenc.ru/filter_from_MainTable_/%D0%9D?page=21"
+        }
+      ],
+      "context": "По справочнику 1910 г., №2279, деревня бывших государственных крестьян, население чувашское и русское, православное; 4 440 десятин удобной и 480 неудобной земли, школа и две водяные мельницы. Категория относится к селению, национальность и надел конкретного человека требуют отдельного источника. 260-летие села отмечалось в 2025 году, подразумеваемый 1765 год основания нуждается в документальной проверке.",
+      "sources": [
+        "https://istmat.org/files/uploads/59897/spisok_naselyonnyh_mest_samarskoy_gubernii_1910.pdf#page=173",
+        "https://abdulinskieprostori.ru/2025/07/28/v-abdulinskom-okruge-prohodyat-dni-sela-posvyashhennye-yubilejnym-datam-obrazovaniya-naselennyh-punktov/",
+        "https://56.rosstat.gov.ru/history",
+        "https://nashipredki.com/document/revizskie-skazki-za-1858-god-derevnya-nizhnie-kurmei-121025"
+      ]
+    },
+    {
+      "id": "emantaevo",
+      "name": "Емантаево",
+      "coords": [
+        53.5461,
+        53.8219
+      ],
+      "coordinatePrecision": "приблизительный центр",
+      "coordinateSource": "https://foto-planeta.com/np/3079/emantaevo.html",
+      "context": "Центр волости в 1910 году. В источнике №2274: 100 дворов, 360 мужчин и 361 женщина, церковь, земская и церковно-приходская школы, водяные мельницы. Административный ориентир семейных документов.",
+      "population": [
+        {
+          "year": 1910,
+          "value": 721,
+          "households": 100,
+          "male": 360,
+          "female": 361
+        }
+      ],
+      "sources": [
+        "https://istmat.org/files/uploads/59897/spisok_naselyonnyh_mest_samarskoy_gubernii_1910.pdf#page=173"
+      ]
+    },
+    {
+      "id": "artemyevka",
+      "name": "Артемьевка",
+      "coords": [
+        53.7189,
+        53.505
+      ],
+      "coordinatePrecision": "приблизительный центр",
+      "coordinateSource": "https://ru.ruwiki.ru/wiki/%D0%90%D1%80%D1%82%D0%B5%D0%BC%D1%8C%D0%B5%D0%B2%D0%BA%D0%B0_%28%D0%9E%D1%80%D0%B5%D0%BD%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+      "context": "Место проживания и погребения Марии Тарасовны по семейной выписке. Энциклопедическая справка указывает основание в 1790 году и первоначальное название Булан-Тамак; требуется сверка оригинальной энциклопедии.",
+      "population": [],
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D1%82%D0%B5%D0%BC%D1%8C%D0%B5%D0%B2%D0%BA%D0%B0_%28%D0%9E%D1%80%D0%B5%D0%BD%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29"
+      ]
+    },
+    {
+      "id": "abdulino",
+      "name": "Абдулино",
+      "coords": null,
+      "context": "Районный архивный и железнодорожный центр. Городской музей сообщает об открытии движения через Абдулино в 1888 году, самостоятельной административной единице с 1917-го и послевоенной электрификации железной дороги.",
+      "population": [],
+      "sources": [
+        "https://xn----7sbdmglfajdfksj4d2aj.xn--p1ai/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0/"
+      ]
+    }
+  ],
+  "migrations": [
+    {
+      "personId": "person-40",
+      "from": "lower-kurmey",
+      "to": "artemyevka",
+      "date": null,
+      "status": "family",
+      "basis": "Место рождения и более позднего проживания, точная дата переезда неизвестна.",
+      "sourceId": "A-0019"
+    }
+  ]
+}
