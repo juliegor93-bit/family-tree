@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const esc=value=>String(value??'Не установлено').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={family:'Семейные сведения',context:'Исторический контекст',primary:'Первичный документ',secondary:'Вторичный источник',hypothesis:'Гипотеза'};
 const fmt=n=>Number(n).toLocaleString('ru-RU');
-async function load(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name);if(!result.ok)throw Error(name);return result.json();}
+async function load(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=20261220-2');if(!result.ok)throw Error(name);return result.json();}
 async function start(){
  const [personData,familyData,eventData,placeData,statData,topicData,sourceData]=await Promise.all(['persons.json','families.json','events.json','places.json','statistics.json','research-topics.json','SOURCES.json'].map(load));
  const people=personData.persons,families=familyData.families,events=eventData.events,places=placeData.places,stats=statData,topics=topicData.topics,sources=sourceData.sources;const bySource=new Map(sources.map(s=>[s.id,s]));const byPerson=new Map(people.map(p=>[p.id,p]));const formatRange=(a,b)=>a===b?String(a):`${a}–${b}`;
