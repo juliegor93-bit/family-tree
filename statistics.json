@@ -364,5 +364,432 @@
     }
   ],
   "otherRegionalSource": "https://istmat.org/files/uploads/43527/rossiyskiy_statisticheskiy_ezhegodnik_2002.pdf#page=117",
-  "limitations": "Малая семейная выборка. Областные числа — периодные; семейные доли — когортные среди указанных детей. Сопоставление только описательное, советские критерии регистрации и границы менялись. В 1933 региональный ряд доступен в составе Средне-Волжского края; не включён в сравнимый ряд области. Возраст брака, образование, гражданские профессии и медицина пока неизвестны."
+  "limitations": "Малая семейная выборка. Областные числа — периодные; семейные доли — когортные среди указанных детей. Сопоставление только описательное, советские критерии регистрации и границы менялись. В 1933 региональный ряд доступен в составе Средне-Волжского края; не включён в сравнимый ряд области. Возраст брака, образование, гражданские профессии и медицина пока неизвестны.",
+  "maternity": {
+    "women": [
+      {
+        "generation": 5,
+        "name": "Ермолаева (имя неизвестно)",
+        "relation": "прапрапрабабушка",
+        "children": 1,
+        "basis": "minimum",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "personId": "person-1",
+        "note": "Известен сын Фёдор; остальные дети могли не попасть в схему."
+      },
+      {
+        "generation": 5,
+        "name": "Михайлова (имя неизвестно)",
+        "relation": "прапрапрабабушка",
+        "children": 1,
+        "basis": "minimum",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "personId": "person-3",
+        "note": "Известен сын Павел; остальные дети могли не попасть в схему."
+      },
+      {
+        "generation": 4,
+        "name": "Ермолаева Прасковья Акимовна",
+        "relation": "прапрабабушка",
+        "children": 1,
+        "basis": "minimum",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "personId": "person-5",
+        "note": "Известен сын Лаврентий."
+      },
+      {
+        "generation": 4,
+        "name": "Михайлова Анна Михайловна",
+        "relation": "прапрабабушка",
+        "children": 1,
+        "basis": "minimum",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "personId": "person-7",
+        "note": "Известна дочь Наталья."
+      },
+      {
+        "generation": 3,
+        "name": "Михайлова Наталья Павловна",
+        "relation": "прабабушка",
+        "children": 11,
+        "basis": "list",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "personId": "person-9",
+        "earlyDeaths": "3 до года по годам рождения и смерти"
+      },
+      {
+        "generation": 3,
+        "name": "Егорова Прасковья",
+        "relation": "прабабушка",
+        "children": 8,
+        "basis": "list",
+        "sourceIds": [
+          "A-0019"
+        ],
+        "personId": "person-39"
+      },
+      {
+        "generation": 2,
+        "name": "Ермолаева Любовь Лаврентьевна",
+        "relation": "бабушка",
+        "children": 6,
+        "basis": "list",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "personId": "person-20",
+        "earlyDeaths": "1 до года, 1 в 1–4 года"
+      },
+      {
+        "generation": 2,
+        "name": "Ермолаева Елизавета Фёдоровна",
+        "relation": "бабушка",
+        "children": 5,
+        "basis": "list",
+        "sourceIds": [
+          "A-0018"
+        ],
+        "personId": "person-23"
+      },
+      {
+        "generation": 2,
+        "name": "Ермолаева Юлия Лаврентьевна",
+        "relation": "двоюродная бабушка",
+        "children": 3,
+        "basis": "list",
+        "sourceIds": [
+          "A-0001",
+          "A-0002"
+        ],
+        "personId": "person-14"
+      },
+      {
+        "generation": 2,
+        "name": "Ермолаева Ольга Лаврентьевна",
+        "relation": "двоюродная бабушка",
+        "children": 5,
+        "basis": "list",
+        "sourceIds": [
+          "A-0001",
+          "A-0002"
+        ],
+        "personId": "person-16"
+      },
+      {
+        "generation": 2,
+        "name": "Муллагалеева Мария Тарасовна (Егорова)",
+        "relation": "двоюродная бабушка",
+        "children": 5,
+        "basis": "list",
+        "sourceIds": [
+          "A-0019"
+        ],
+        "personId": "person-40"
+      },
+      {
+        "generation": 2,
+        "name": "Ермолаева Валентина Тарасовна (Егорова)",
+        "relation": "двоюродная бабушка",
+        "children": 6,
+        "basis": "list",
+        "sourceIds": [
+          "A-0019"
+        ],
+        "personId": "person-42"
+      },
+      {
+        "generation": 2,
+        "name": "Ермолаева Елена Тарасовна (Егорова)",
+        "relation": "двоюродная бабушка",
+        "children": 5,
+        "basis": "list",
+        "sourceIds": [
+          "A-0019"
+        ],
+        "personId": "person-43"
+      },
+      {
+        "generation": 2,
+        "name": "Луценко Тамара Тарасовна (Егорова)",
+        "relation": "двоюродная бабушка",
+        "children": 1,
+        "basis": "list",
+        "sourceIds": [
+          "A-0019"
+        ],
+        "personId": "person-45"
+      },
+      {
+        "generation": 2,
+        "name": "Онищенко Юлия Тарасовна (Егорова)",
+        "relation": "двоюродная бабушка",
+        "children": 1,
+        "basis": "list",
+        "sourceIds": [
+          "A-0019"
+        ],
+        "personId": "person-46"
+      },
+      {
+        "generation": 2,
+        "name": "Галина",
+        "relation": "сестра бабушки",
+        "children": 0,
+        "basis": "child",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "personId": "person-15",
+        "note": "Умерла в год рождения."
+      },
+      {
+        "generation": 2,
+        "name": "Алексеева Нина Ефимовна",
+        "relation": "жена брата бабушки",
+        "children": 4,
+        "basis": "list",
+        "sourceIds": [
+          "A-0001"
+        ]
+      },
+      {
+        "generation": 2,
+        "name": "Иванова Елизавета Родионовна",
+        "relation": "жена брата бабушки",
+        "children": 4,
+        "basis": "list",
+        "sourceIds": [
+          "A-0001"
+        ],
+        "earlyDeaths": "1 в 1–4 года (Лера, 1958–1960)"
+      },
+      {
+        "generation": 2,
+        "name": "Сорокина Надежда Александровна",
+        "relation": "жена брата бабушки",
+        "children": 2,
+        "basis": "list",
+        "sourceIds": [
+          "A-0002",
+          "A-0003"
+        ]
+      },
+      {
+        "generation": 2,
+        "name": "Жена Николая Лаврентьевича Ермолаева",
+        "relation": "жена брата бабушки",
+        "children": 2,
+        "basis": "list",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "earlyDeaths": "1 в 1–4 года (Дмитрий, 1986–1990)"
+      },
+      {
+        "generation": 2,
+        "name": "Альбина, супруга Григория Лаврентьевича",
+        "relation": "жена брата бабушки",
+        "children": 1,
+        "basis": "minimum",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "note": "В схеме прямо указано, что Радик — её сын. Мать второго сына не указана."
+      },
+      {
+        "generation": 2,
+        "name": "Другая супруга Григория Лаврентьевича",
+        "relation": "жена брата бабушки",
+        "children": null,
+        "basis": "unknown",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "note": "Семейная схема не указывает, кто был матерью второго сына Григория."
+      },
+      {
+        "generation": 2,
+        "name": "Жена Василия Тарасовича Егорова",
+        "relation": "жена брата дедушки",
+        "children": 3,
+        "basis": "list",
+        "sourceIds": [
+          "A-0019"
+        ]
+      },
+      {
+        "generation": 2,
+        "name": "Мать детей Николая Тарасовича Егорова",
+        "relation": "жена или партнёр брата дедушки",
+        "children": null,
+        "basis": "unknown",
+        "sourceIds": [
+          "A-0019"
+        ],
+        "note": "В GEDCOM указаны двое детей Николая, но мать не записана."
+      },
+      {
+        "generation": 1,
+        "name": "Ерофеева Светлана Анатольевна",
+        "relation": "мама",
+        "children": 2,
+        "basis": "list",
+        "sourceIds": [
+          "A-0002",
+          "A-0019"
+        ],
+        "personId": "person-30"
+      },
+      {
+        "generation": 1,
+        "name": "Людмила",
+        "relation": "тётя",
+        "children": null,
+        "basis": "unknown",
+        "sourceIds": [
+          "A-0018"
+        ],
+        "personId": "person-31"
+      },
+      {
+        "generation": 1,
+        "name": "Валентина",
+        "relation": "тётя",
+        "children": null,
+        "basis": "unknown",
+        "sourceIds": [
+          "A-0018"
+        ],
+        "personId": "person-32"
+      },
+      {
+        "generation": 1,
+        "name": "Наталья",
+        "relation": "тётя",
+        "children": null,
+        "basis": "unknown",
+        "sourceIds": [
+          "A-0018"
+        ],
+        "personId": "person-33"
+      },
+      {
+        "generation": 1,
+        "name": "Егорова Римма Валерьевна",
+        "relation": "сестра отца",
+        "children": 0,
+        "basis": "child",
+        "sourceIds": [
+          "A-0002"
+        ],
+        "personId": "person-24",
+        "note": "Умерла в 207 дней."
+      },
+      {
+        "generation": 1,
+        "name": "Жена Игоря Валерьевича Егорова",
+        "relation": "тётя по браку",
+        "children": 2,
+        "basis": "list",
+        "sourceIds": [
+          "A-0002"
+        ]
+      },
+      {
+        "generation": 1,
+        "name": "Жена Геннадия Валерьевича Егорова",
+        "relation": "тётя по браку",
+        "children": 2,
+        "basis": "list",
+        "sourceIds": [
+          "A-0002"
+        ]
+      },
+      {
+        "generation": 1,
+        "name": "Жена Владимира Валерьевича Егорова",
+        "relation": "тётя по браку",
+        "children": 2,
+        "basis": "list",
+        "sourceIds": [
+          "A-0002"
+        ]
+      }
+    ],
+    "generations": [
+      {
+        "generation": 5,
+        "label": "Поколение прапрапрабабушек",
+        "women": 2,
+        "included": 0,
+        "children": 0,
+        "average": null,
+        "threePlus": 0,
+        "minOnly": 2,
+        "unknown": 0,
+        "diedInChildhood": 0
+      },
+      {
+        "generation": 4,
+        "label": "Поколение прапрабабушек",
+        "women": 2,
+        "included": 0,
+        "children": 0,
+        "average": null,
+        "threePlus": 0,
+        "minOnly": 2,
+        "unknown": 0,
+        "diedInChildhood": 0
+      },
+      {
+        "generation": 3,
+        "label": "Поколение прабабушек",
+        "women": 2,
+        "included": 2,
+        "children": 19,
+        "average": 9.5,
+        "threePlus": 2,
+        "minOnly": 0,
+        "unknown": 0,
+        "diedInChildhood": 0
+      },
+      {
+        "generation": 2,
+        "label": "Поколение бабушек и двоюродных бабушек",
+        "women": 18,
+        "included": 14,
+        "children": 52,
+        "average": 3.71,
+        "threePlus": 10,
+        "minOnly": 1,
+        "unknown": 2,
+        "diedInChildhood": 1
+      },
+      {
+        "generation": 1,
+        "label": "Поколение мамы и тёть",
+        "women": 8,
+        "included": 4,
+        "children": 8,
+        "average": 2,
+        "threePlus": 0,
+        "minOnly": 0,
+        "unknown": 3,
+        "diedInChildhood": 1
+      }
+    ],
+    "scope": "Прямые предки Юлии, их сёстры, жёны братьев бабушек и дедушек, мама и тёти. Поколение определяется по родству с Юлией. В исходных схемах неизвестны некоторые имена и составы семей.",
+    "method": "Среднее — число указанных в семейных списках детей, делённое на число женщин с таким списком. В расчёт входят матери с перечисленными детьми, в том числе умершими, если они записаны. Женщины, у которых известен лишь один предок или часть детей, умершие в детстве и женщины без сведений о детях показаны в таблице отдельно. Среднее описывает доступные семейные записи и может измениться при новых находках.",
+    "largeFamilyDefinition": "Для сравнения многодетными считаются женщины, у которых в семейных списках трое и более детей."
+  }
 }
