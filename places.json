@@ -121,12 +121,18 @@
     {
       "id": "abdulino",
       "name": "Абдулино",
-      "coords": null,
+      "coords": [
+        53.68333,
+        53.65
+      ],
       "context": "В Абдулино находится районный архив. По сведениям городского музея, движение по железной дороге открыли в 1888 году, самостоятельной административной единицей Абдулино стало в 1917-м. После войны железную дорогу электрифицировали.",
       "population": [],
       "sources": [
-        "https://xn----7sbdmglfajdfksj4d2aj.xn--p1ai/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0/"
-      ]
+        "https://xn----7sbdmglfajdfksj4d2aj.xn--p1ai/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0/",
+        "https://htmlweb.ru/geo/country/ru/city/1457"
+      ],
+      "coordinatePrecision": "приблизительный центр города",
+      "coordinateSource": "https://htmlweb.ru/geo/country/ru/city/1457"
     }
   ],
   "migrations": [
