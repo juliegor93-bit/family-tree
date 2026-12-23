@@ -1,10 +1,19 @@
 'use strict';
 const get=id=>document.getElementById(id);
 const familyEsc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=tikhonov-docs-2');if(!result.ok)throw Error(name);return result.json();}
+function renderAvatar(element,person){
+ element.replaceChildren(document.createTextNode(person.name.split(' ').slice(0,2).map(x=>x[0]).join('')));
+ element.classList.toggle('has-portrait',Boolean(person.photo));
+ if(!person.photo)return;
+ const picture=document.createElement('img');picture.alt='';picture.src=person.photo.path;
+ if(person.photo.crop){const c=person.photo.crop;picture.style.width=c.width/c.size*100+'%';picture.style.height=c.height/c.size*100+'%';picture.style.left=-c.x/c.size*100+'%';picture.style.top=-c.y/c.size*100+'%';}
+ picture.addEventListener('error',()=>picture.remove());element.append(picture);
+}
+async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-portraits-1');if(!result.ok)throw Error(name);return result.json();}
 async function buildTree(){
  const [personData,familyData]=await Promise.all([treeLoad('persons.json'),treeLoad('families.json')]);
  const people=personData.persons,families=familyData.families,byId=new Map(people.map(person=>[person.id,person]));
+ get('tree-count').textContent=people.length+' родственников · от предков к детям';
  const graph=get('all-tree'),canvas=get('fullcanvas'),scaleBox=get('graph-scale'),find=get('find');
  const pos=new Map(people.filter(p=>p.layout).map(p=>[p.id,{...p.layout}]));
  const maxAt=y=>Math.max(30,...[...pos.values()].filter(p=>p.y===y).map(p=>p.x+158));
@@ -28,11 +37,11 @@ async function buildTree(){
   if(parents.length===2&&parents[0].y===parents[1].y){const [a,b]=[...parents].sort((a,b)=>a.x-b.x);paths.push(`<path class="marriage" d="M ${a.x+146} ${a.y+48} H ${b.x}"/>`);}
   const cx=parents.reduce((sum,p)=>sum+p.x+73,0)/parents.length,py=parents[0].y;const sy=py+(parents.length===2?48:96),mid=(py+96+Math.min(...kids.map(k=>k.y)))/2,kx=kids.map(k=>k.x+73);const lo=Math.min(cx,...kx),hi=Math.max(cx,...kx);paths.push(`<path class="descent ${f.status==='hypothesis'?'dashed':''}" d="M ${cx} ${sy} V ${mid} M ${lo} ${mid} H ${hi}${kids.map((k,i)=>` M ${kx[i]} ${mid} V ${k.y}`).join('')}"/>`);
  }
- const genNames=['Поколение V · более ранние предки','Поколение IV · прапрадеды','Поколение III · прадеды','Поколение II · дедушки, бабушки и их сиблинги','Поколение I · родители, тёти и дяди','Юлия и Анна'];
+ const genNames=['Поколение V · более ранние предки','Поколение IV · прапрадеды','Поколение III · прадеды','Поколение II · дедушки, бабушки и их сиблинги','Поколение I · родители, тёти и дяди','Поколение Юлии и Анны'];
  graph.innerHTML=`<svg aria-hidden="true" class="kin-lines" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">${paths.join('')}</svg>${genNames.map((name,i)=>`<div class="gen-graph-label" style="top:${60+i*145+Math.max(0,60-minimumY)-28}px">${familyEsc(name)}</div>`).join('')}`;
- for(const p of people){const box=document.createElement('button');const xy=pos.get(p.id);box.id=p.id;box.className='person-card graph-card'+(p.isMe?' me':p.isDirect?' direct':'')+(p.isCandidate?' candidate':'');box.style.left=xy.x+'px';box.style.top=xy.y+'px';box.setAttribute('aria-label','Карточка '+p.name);let initials=p.name.split(' ').slice(0,2).map(x=>x[0]).join('');box.innerHTML=`<span class="avatar">${familyEsc(initials)}</span><span class="person-name"><b>${familyEsc(p.name)}</b><span>${familyEsc(p.year)}</span><small>${p.isMe?'Это вы':p.isCandidate?'Кандидат':''}</small></span>`;graph.append(box);}
+ for(const p of people){const box=document.createElement('button');const xy=pos.get(p.id);box.id=p.id;box.className='person-card graph-card'+(p.isMe?' me':p.isDirect?' direct':'')+(p.isCandidate?' candidate':'');box.style.left=xy.x+'px';box.style.top=xy.y+'px';box.setAttribute('aria-label','Карточка '+p.name);box.innerHTML=`<span class="avatar"></span><span class="person-name"><b>${familyEsc(p.name)}</b><span>${familyEsc(p.year)}</span><small>${p.isMe?'Это вы':p.isCandidate?'Кандидат':''}</small></span>`;renderAvatar(box.querySelector('.avatar'),p);graph.append(box);}
  const cards=[...graph.querySelectorAll('.graph-card')],me=cards.find(c=>byId.get(c.id).isMe);let zoom=.85;
- function show(card){const p=byId.get(card.id);cards.forEach(c=>c.classList.toggle('selected',c===card));for(const [id,value] of Object.entries({pname:p.name,pyear:p.year,pstatus:p.status,pavatar:p.name.split(' ').slice(0,2).map(x=>x[0]).join(''),pplace:p.place,pdetail:p.notes||p.detail,pjob:p.profession,peducation:p.education,pdeathcause:p.deathcause,psource:p.source||'Семейная схема'})){const e=get(id);if(e)e.textContent=value||'Не установлено';}const topic=get('person-history-link');if(topic)topic.href='encyclopedia.html#timeline';}
+ function show(card){const p=byId.get(card.id);cards.forEach(c=>c.classList.toggle('selected',c===card));for(const [id,value] of Object.entries({pname:p.name,pyear:p.year,pstatus:p.status,pplace:p.place,pdetail:p.notes||p.detail,pjob:p.profession,peducation:p.education,pdeathcause:p.deathcause,psource:p.source||'Семейная схема'})){const e=get(id);if(e)e.textContent=value||'Не установлено';}renderAvatar(get('pavatar'),p);const topic=get('person-history-link');if(topic)topic.href='encyclopedia.html#timeline';}
  const range=get('pan-range'),left=get('pan-left'),right=get('pan-right');function sync(){const limit=Math.max(0,canvas.scrollWidth-canvas.clientWidth);range.max=String(limit);range.value=String(Math.round(canvas.scrollLeft));range.disabled=limit===0;left.disabled=canvas.scrollLeft<1;right.disabled=canvas.scrollLeft>=limit-1;}
  function move(delta){canvas.scrollBy({left:delta,behavior:'smooth'});}range.oninput=()=>{canvas.scrollLeft=Number(range.value);sync();};left.onclick=()=>move(-Math.max(240,canvas.clientWidth*.75));right.onclick=()=>move(Math.max(240,canvas.clientWidth*.75));canvas.addEventListener('scroll',sync,{passive:true});window.addEventListener('resize',sync);
  function apply(z){zoom=Math.max(.12,Math.min(1.7,z));graph.style.transform=`scale(${zoom})`;scaleBox.style.width=width*zoom+'px';scaleBox.style.height=height*zoom+'px';requestAnimationFrame(sync);}
