@@ -133,6 +133,34 @@
       ],
       "coordinatePrecision": "приблизительный центр города",
       "coordinateSource": "https://htmlweb.ru/geo/country/ru/city/1457"
+    },
+    {
+      "id": "moscow",
+      "name": "Москва",
+      "coords": [
+        37.6,
+        55.75
+      ],
+      "coordinatePrecision": "приблизительный центр города",
+      "context": "Юлия Егорова живёт в Москве и работает контент-лидом в «Сетке» (hh). Год переезда и прежнее место проживания пока не указаны.",
+      "sources": [
+        "https://www.mos.ru/upload/documents/files/2023Gosdoklad.pdf#page=8"
+      ],
+      "population": []
+    },
+    {
+      "id": "nefteyugansk",
+      "name": "Нефтеюганск",
+      "coords": [
+        72.6,
+        61.1
+      ],
+      "coordinatePrecision": "приблизительный центр города",
+      "context": "Владимир Валерьевич Егоров живёт в Нефтеюганске, где вместе с женой занимается продажей кондитерских изделий. Дата переезда и прежнее место проживания пока не указаны.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q172616"
+      ],
+      "population": []
     }
   ],
   "migrations": [
@@ -144,6 +172,24 @@
       "status": "family",
       "basis": "Место рождения и более позднего проживания, точная дата переезда неизвестна.",
       "sourceId": "A-0019"
+    },
+    {
+      "personId": "person-34",
+      "from": null,
+      "to": "moscow",
+      "date": null,
+      "status": "family",
+      "basis": "Город проживания по сообщению Юлии. Исходная точка и дата неизвестны.",
+      "sourceId": "family-occupations-20261223"
+    },
+    {
+      "personId": "person-28",
+      "from": null,
+      "to": "nefteyugansk",
+      "date": null,
+      "status": "family",
+      "basis": "Город проживания по сообщению Юлии. Исходная точка и дата неизвестны.",
+      "sourceId": "family-occupations-20261223"
     }
   ]
 }
