@@ -281,7 +281,7 @@
       "region": "Оренбургская область",
       "births": 48363,
       "infantDeaths": 1546,
-      "ratioPer1000": 32.0,
+      "ratioPer1000": 32,
       "ruralBirths": 28175,
       "ruralInfantDeaths": 887,
       "ruralRatioPer1000": 31.5,
@@ -397,7 +397,7 @@
       },
       {
         "generation": 4,
-        "name": "Ермолаева Прасковья Акимовна",
+        "name": "Параскева Захарова",
         "relation": "прапрабабушка",
         "children": 1,
         "basis": "minimum",
