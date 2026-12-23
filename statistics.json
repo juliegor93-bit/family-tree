@@ -281,7 +281,7 @@
       "region": "Оренбургская область",
       "births": 48363,
       "infantDeaths": 1546,
-      "ratioPer1000": 32,
+      "ratioPer1000": 32.0,
       "ruralBirths": 28175,
       "ruralInfantDeaths": 887,
       "ruralRatioPer1000": 31.5,
@@ -669,7 +669,7 @@
       },
       {
         "generation": 1,
-        "name": "Валентина",
+        "name": "Тюрькова Валентина (Ерофеева)",
         "relation": "тётя",
         "children": null,
         "basis": "unknown",
@@ -680,14 +680,16 @@
       },
       {
         "generation": 1,
-        "name": "Наталья",
+        "name": "Ерофеева Наталья",
         "relation": "тётя",
-        "children": null,
-        "basis": "unknown",
+        "children": 1,
+        "basis": "minimum",
         "sourceIds": [
-          "A-0018"
+          "A-0018",
+          "family-occupations-20261223"
         ],
-        "personId": "person-33"
+        "personId": "person-33",
+        "note": "Известна дочь Светлана Лысенкова. Полный состав семьи неизвестен."
       },
       {
         "generation": 1,
@@ -830,8 +832,8 @@
         "children": 8,
         "average": 2,
         "threePlus": 0,
-        "minOnly": 0,
-        "unknown": 3,
+        "minOnly": 1,
+        "unknown": 2,
         "diedInChildhood": 1
       }
     ],
