@@ -1090,6 +1090,66 @@
       "status": "reviewed",
       "evidenceStatus": "secondary",
       "notes": "Историческое исследование паспортной системы и практических препятствий к выезду из колхоза."
+    },
+    {
+      "id": "tikhonov-vpp-1944",
+      "title": "Фёдор Алексеевич Тихонов. Именной список 365-го запасного стрелкового полка, 16.06.1944",
+      "authorOrOrganization": "ЦАМО РФ, портал «Память народа»",
+      "documentDate": "1944-06-16",
+      "url": "https://pamyat-naroda.ru/heroes/person-hero101004882/",
+      "archiveReference": "ЦАМО ф. 8568, оп. 73991, д. 47",
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-23",
+      "type": "military personnel record",
+      "availability": "web",
+      "status": "reviewed",
+      "evidenceStatus": "primary",
+      "notes": "Индекс и оригинал списка доступны. 1903 г. р., Абдулинский район, призван 12.02.1942 Абдулинским РВК, красноармеец. 16.06.1944 выбыл из 365-го запасного стрелкового полка в 40-ю учебную стрелковую дивизию. Именная строка оригинала требует более подробного чтения."
+    },
+    {
+      "id": "tikhonov-vpp-hospital",
+      "title": "Фёдор Алексеевич Тихонов. Запись о прибытии из эвакуационного госпиталя №359",
+      "authorOrOrganization": "ЦАМО РФ, портал «Память народа»",
+      "documentDate": null,
+      "url": "https://pamyat-naroda.ru/heroes/person-hero101004882/",
+      "archiveReference": "ЦАМО ф. 8568, оп. 73991, д. 36",
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-23",
+      "type": "military personnel record index",
+      "availability": "web index; scan unavailable",
+      "status": "reviewed",
+      "evidenceStatus": "primary",
+      "notes": "Именной указатель: 1903 г. р., Нижний Курмей, рядовой, призван в 1942 г., прибыл из ЭГ 359 в 365-й запасной стрелковый полк. Скан не доступен. Причина пребывания в госпитале неизвестна."
+    },
+    {
+      "id": "tikhonov-rvk",
+      "title": "Фёдор Алексеевич Тихонов. Запись военкомата о призыве",
+      "authorOrOrganization": "Военкомат по месту учёта, портал «Память народа»",
+      "documentDate": null,
+      "url": "https://pamyat-naroda.ru/heroes/sm-person_rvk1097242972/",
+      "archiveReference": null,
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-23",
+      "type": "military record index",
+      "availability": "web index",
+      "status": "reviewed",
+      "evidenceStatus": "primary",
+      "notes": "1903 г. р., село Нижний Курмей Абдулинского района Чкаловской области, рядовой. Дата призыва 05.02.1942. Отличается от записи запасного полка (12.02.1942)."
+    },
+    {
+      "id": "bakhchevod-dictionary",
+      "title": "Толковый словарь русского языка. Бахчевод, бахчеводство",
+      "authorOrOrganization": "Институт русского языка им. В. В. Виноградова РАН",
+      "documentDate": null,
+      "url": "https://ruslang.ru/sites/default/files/doc/normativnyje_slovari/tolkovyj_slovar_chast1_A-N.pdf#page=30",
+      "archiveReference": null,
+      "pageOrFrame": "30",
+      "checkedAt": "2026-12-23",
+      "type": "dictionary",
+      "availability": "web",
+      "status": "reviewed",
+      "evidenceStatus": "context",
+      "notes": "Бахчевод выращивает бахчевые культуры, например арбузы, дыни, тыквы."
     }
   ]
 }
