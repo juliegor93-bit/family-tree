@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const esc=value=>String(value??'Не установлено').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={family:'Семейные сведения',context:'Исторический контекст',primary:'Первичный документ',secondary:'Вторичный источник',hypothesis:'Гипотеза'};
 const fmt=n=>Number(n).toLocaleString('ru-RU');
-async function load(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=20261221-1');if(!result.ok)throw Error(name);return result.json();}
+async function load(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=yandexmap-1');if(!result.ok)throw Error(name);return result.json();}
 async function start(){
  const [personData,familyData,eventData,placeData,statData,topicData,sourceData]=await Promise.all(['persons.json','families.json','events.json','places.json','statistics.json','research-topics.json','SOURCES.json'].map(load));
  const people=personData.persons,families=familyData.families,events=eventData.events,places=placeData.places,stats=statData,topics=topicData.topics,sources=sourceData.sources;const bySource=new Map(sources.map(s=>[s.id,s]));const byPerson=new Map(people.map(p=>[p.id,p]));const formatRange=(a,b)=>a===b?String(a):`${a}–${b}`;
@@ -21,27 +21,24 @@ async function start(){
  }
  function renderEvents(){const q=$('event-search').value.toLowerCase();const found=events.filter(e=>`${e.title} ${e.category} ${e.startYear} ${e.endYear}`.toLowerCase().includes(q));$('event-list').innerHTML=found.map(e=>`<button data-event="${esc(e.id)}" class="${e.id===selected.id?'selected':''}">${esc(e.title)}<span>${formatRange(e.startYear,e.endYear)} · ${esc(e.category)}</span></button>`).join('')||'<p class="note">Нет совпадений</p>'; $('event-list').querySelectorAll('button').forEach(b=>b.onclick=()=>showEvent(events.find(e=>e.id===b.dataset.event)));}
  $('event-search').addEventListener('input',renderEvents);$('timeline-ruler').innerHTML=events.map(e=>`<button data-event="${esc(e.id)}" title="${esc(e.title)}">${e.startYear}</button>`).join('');$('timeline-ruler').querySelectorAll('button').forEach(b=>b.onclick=()=>showEvent(events.find(e=>e.id===b.dataset.event)));renderEvents();showEvent(events[0]);
- // The map uses settlement centres; the dashed line connects two known places of residence.
- const plotted=places.filter(p=>p.coords),a=plotted.find(p=>p.id==='lower-kurmey'),b=plotted.find(p=>p.id==='artemyevka'),markers=new Map();
- const placeIcon=(id,selected)=>L.divIcon({className:'family-map-pin'+(selected?' selected':''),html:'<span></span>',iconSize:[24,24],iconAnchor:[12,12]});
- function displayPlace(p){$('place-detail').innerHTML=`<h3>${esc(p.name)}</h3><p>${esc(p.context)}</p>${p.coords?`<p class="note">${p.coords.join(', ')} · ${esc(p.coordinatePrecision)}</p>`:''}${p.jurisdictions?`<h4>К какой губернии или области относилось село</h4>${p.jurisdictions.map(j=>`<div class="metric-row"><small>${esc(j.period)}</small><span>${esc(j.name)}</span></div>`).join('')}`:''}<div class="source">${p.sources.map((url,i)=>`<a href="${esc(url)}" target="_blank" rel="noopener">Источник ${i+1}</a>`).join('')}</div>`;document.querySelectorAll('[data-place]').forEach(c=>c.classList.toggle('choice',c.dataset.place===p.id));if(markers.has(p.id)){markers.forEach((marker,id)=>marker.setIcon(placeIcon(id,id===p.id)));markers.get(p.id).openTooltip();}}
-
- const mapHost=$('map');
- if(window.L){
-  const map=L.map(mapHost,{scrollWheelZoom:false}).fitBounds(plotted.map(p=>p.coords),{padding:[35,35],maxZoom:12});
-  const tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
-  L.polyline([a.coords,b.coords],{color:'#171B20',weight:2,dashArray:'7 7'}).addTo(map);
-  for(const p of plotted){const marker=L.marker(p.coords,{icon:placeIcon(p.id,p.id===a.id),title:p.name,alt:p.name}).addTo(map).bindTooltip(esc(p.name),{direction:'top',offset:[0,-10]});marker.on('click',()=>displayPlace(p));markers.set(p.id,marker);}
-  tiles.on('tileerror',()=>{$('map-note').textContent='Если карта не загрузилась, населённые пункты можно открыть в OpenStreetMap по ссылкам под картой.';});
- }else{
-  const minLon=Math.min(...plotted.map(p=>p.coords[1])),maxLon=Math.max(...plotted.map(p=>p.coords[1])),minLat=Math.min(...plotted.map(p=>p.coords[0])),maxLat=Math.max(...plotted.map(p=>p.coords[0]));
-  const px=p=>48+(p.coords[1]-minLon)/(maxLon-minLon)*420,py=p=>235-(p.coords[0]-minLat)/(maxLat-minLat)*190;
-  mapHost.innerHTML=`<svg viewBox="0 0 540 280" role="img" aria-label="Схема населённых пунктов"><path d="M ${px(a)} ${py(a)} L ${px(b)} ${py(b)}" stroke="#171B20" stroke-dasharray="7 6" stroke-width="2"/><text x="24" y="18">С ↑</text>${plotted.map(p=>`<g role="button" tabindex="0" data-place="${p.id}" aria-label="${esc(p.name)}"><circle cx="${px(p)}" cy="${py(p)}" r="9"/><text x="${px(p)}" y="${py(p)-14}" text-anchor="middle">${esc(p.name)}</text></g>`).join('')}</svg>`;
-  mapHost.querySelectorAll('[data-place]').forEach(g=>{const action=()=>displayPlace(places.find(p=>p.id===g.dataset.place));g.onclick=action;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action();}};});
-  $('map-note').textContent='Интерактивная карта пока недоступна. Ниже — ссылки на OpenStreetMap.';
- }
- $('map-links').innerHTML=plotted.map(p=>`<a href="https://www.openstreetmap.org/?mlat=${p.coords[0]}&mlon=${p.coords[1]}#map=13/${p.coords[0]}/${p.coords[1]}" target="_blank" rel="noopener">${esc(p.name)}</a>`).join(' · ');
- displayPlace(a);
+ // Yandex Maps widget with the known settlement centres and independent history controls.
+ const plotted=places.filter(p=>p.coords),a=plotted.find(p=>p.id==='lower-kurmey');
+ const coordinates=p=>[p.coords[1],p.coords[0]].join(',');
+ const allPoints=plotted.map(coordinates).join('~');
+ const centre=[(Math.min(...plotted.map(p=>p.coords[1]))+Math.max(...plotted.map(p=>p.coords[1])))/2,(Math.min(...plotted.map(p=>p.coords[0]))+Math.max(...plotted.map(p=>p.coords[0])))/2].join(',');
+ const mapHost=$('map'), mapFrame=document.createElement('iframe');
+ mapFrame.title='Яндекс Карты — места семейной истории';
+ mapFrame.loading='lazy';
+ mapFrame.allowFullscreen=true;
+ mapHost.replaceChildren(mapFrame);
+ const overviewZoom=mapHost.clientWidth<420?9:10;
+ function mapUrl(place){const query=new URLSearchParams({ll:place?coordinates(place):centre,z:place?'13':String(overviewZoom),pt:allPoints,l:'map'});return 'https://yandex.ru/map-widget/v1/?'+query;}
+ function showMap(place){mapFrame.src=mapUrl(place);$('map-open').href='https://yandex.ru/maps/?ll='+encodeURIComponent(place?coordinates(place):centre)+'&z='+(place?13:overviewZoom)+'&pt='+encodeURIComponent(allPoints);}
+ function displayPlace(p){$('place-detail').innerHTML=`<h3>${esc(p.name)}</h3><p>${esc(p.context)}</p>${p.coords?`<p class="note">${p.coords.join(', ')} · ${esc(p.coordinatePrecision)}</p>`:''}${p.jurisdictions?`<h4>К какой губернии или области относилось село</h4>${p.jurisdictions.map(j=>`<div class="metric-row"><small>${esc(j.period)}</small><span>${esc(j.name)}</span></div>`).join('')}`:''}<div class="source">${p.sources.map((url,i)=>`<a href="${esc(url)}" target="_blank" rel="noopener">Источник ${i+1}</a>`).join('')}</div>`;document.querySelectorAll('[data-place]').forEach(c=>c.classList.toggle('choice',c.dataset.place===p.id));}
+ $('map-links').innerHTML=`<button type="button" id="map-overview">Все места</button>${plotted.map(p=>`<button type="button" data-place="${esc(p.id)}">${esc(p.name)}</button>`).join('')}<a id="map-open" target="_blank" rel="noopener">Открыть в Яндекс Картах ↗</a>`;
+ $('map-overview').onclick=()=>showMap();
+ $('map-links').querySelectorAll('[data-place]').forEach(button=>button.onclick=()=>{const place=plotted.find(p=>p.id===button.dataset.place);displayPlace(place);showMap(place);});
+ displayPlace(a);showMap();
  $('place-cards').innerHTML=places.map(p=>`<article class="card"><h3>${esc(p.name)}</h3><p>${esc(p.context)}</p>${p.population?.length?`<div class="table-wrap"><table><thead><tr><th>Год</th><th>Жители</th>${p.population.some(x=>x.households)?'<th>Дворы</th>':''}</tr></thead><tbody>${p.population.map(x=>`<tr><td>${x.year}</td><td>${fmt(x.value)}</td>${p.population.some(x=>x.households)?`<td>${x.households??'—'}</td>`:''}</tr>`).join('')}</tbody></table></div>`:''}</article>`).join('');
  const maternity=stats.maternity;
  const maternityGroupCard=g=>`<div class="maternity-group"><h4>${esc(g.label)}</h4><b>${g.average===null?'—':fmt(g.average)}</b><div class="maternity-bar" aria-hidden="true"><span style="width:${g.average===null?0:g.average/Math.max(...maternity.generations.map(x=>x.average??0))*100}%"></span></div><p class="note">${g.included?`${g.included} женщин, детей — ${g.children}. Из них ${g.threePlus} матерей с тремя и более детьми`:'Семейные списки пока не найдены.'}</p><p class="note">В расчёте ${g.included} из ${g.women} женщин.</p></div>`;
