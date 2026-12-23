@@ -161,6 +161,16 @@
         "person-53"
       ],
       "status": "primary"
+    },
+    {
+      "id": "family-13",
+      "partnerIds": [
+        "person-33"
+      ],
+      "childIds": [
+        "person-54"
+      ],
+      "status": "family"
     }
   ]
 }
