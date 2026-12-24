@@ -3,12 +3,12 @@ const $=id=>document.getElementById(id);
 const esc=value=>String(value??'Не установлено').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={family:'Семейные сведения',context:'Исторический контекст',primary:'Первичный документ',secondary:'Вторичный источник',hypothesis:'Гипотеза'};
 const fmt=n=>Number(n).toLocaleString('ru-RU');
-async function load(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-album-5');if(!result.ok)throw Error(name);return result.json();}
+async function load(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-album-6');if(!result.ok)throw Error(name);return result.json();}
 async function start(){
  const [personData,familyData,eventData,placeData,statData,topicData,sourceData]=await Promise.all(['persons.json','families.json','events.json','places.json','statistics.json','research-topics.json','SOURCES.json'].map(load));
  const people=personData.persons,families=familyData.families,events=eventData.events,places=placeData.places,stats=statData,topics=topicData.topics,sources=sourceData.sources;const bySource=new Map(sources.map(s=>[s.id,s]));const byPerson=new Map(people.map(p=>[p.id,p]));const formatRange=(a,b)=>a===b?String(a):`${a}–${b}`;
  $('count').textContent=people.length;
- document.querySelector('main').addEventListener('click',event=>{const link=event.target.closest('[data-tree-person]');if(link){const id=encodeURIComponent(link.dataset.treePerson);document.querySelector('.tree-frame').src='report.html?embed=1&v=album-26&person='+id+'#'+id;}});
+ document.querySelector('main').addEventListener('click',event=>{const link=event.target.closest('[data-tree-person]');if(link){const id=encodeURIComponent(link.dataset.treePerson);document.querySelector('.tree-frame').src='report.html?embed=1&v=album-27&person='+id+'#'+id;}});
  const sourceLinks=ids=>`<div class="source">Источники: ${ids.map(id=>{const s=bySource.get(id);return s?.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s?.title??id)}).join(' · ')}</div>`;
  const badge=status=>`<span class="badge ${esc(status)}">${esc(labels[status]??status)}</span>`;
  for(const t of topics.filter(t=>['peasants','daily'].includes(t.id))){const host=$(`${t.id}-content`);if(host)host.innerHTML=`<p class="intro">${esc(t.intro)}</p><div class="grid">${t.items.map(i=>`<article class="card">${badge(i.status)}<h3>${esc(i.title)}</h3><p>${esc(i.text)}</p>${sourceLinks(i.sourceIds)}</article>`).join('')}</div>`;}
