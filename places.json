@@ -161,6 +161,34 @@
         "https://www.wikidata.org/wiki/Q172616"
       ],
       "population": []
+    },
+    {
+      "id": "tolyatti",
+      "name": "Тольятти",
+      "coords": [
+        49.42,
+        53.51
+      ],
+      "coordinatePrecision": "приблизительный центр города",
+      "context": "Тольятти указан в анкетах Вячеслава Егорова и Владимира Ерофеева. Владимир называет его родным городом.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Тольятти"
+      ],
+      "population": []
+    },
+    {
+      "id": "orenburg",
+      "name": "Оренбург",
+      "coords": [
+        55.1,
+        51.77
+      ],
+      "coordinatePrecision": "приблизительный центр города",
+      "context": "Светлана Лысенкова указала Оренбург как родной город и место работы.",
+      "sources": [
+        "https://orenburg.ginfo.ru/"
+      ],
+      "population": []
     }
   ],
   "migrations": [
@@ -190,6 +218,42 @@
       "status": "family",
       "basis": "Город проживания по сообщению Юлии. Исходная точка и дата неизвестны.",
       "sourceId": "family-occupations-20261223"
+    },
+    {
+      "personId": "person-29",
+      "to": "tolyatti",
+      "from": null,
+      "date": null,
+      "status": "family",
+      "basis": "Город по семейной анкете. Сведения о переезде отсутствуют.",
+      "sourceId": "A-0034"
+    },
+    {
+      "personId": "person-37",
+      "to": "tolyatti",
+      "from": null,
+      "date": null,
+      "status": "family",
+      "basis": "Город по семейной анкете. Сведения о переезде отсутствуют.",
+      "sourceId": "A-0034"
+    },
+    {
+      "personId": "person-54",
+      "to": "orenburg",
+      "from": null,
+      "date": null,
+      "status": "family",
+      "basis": "Город по семейной анкете. Сведения о переезде отсутствуют.",
+      "sourceId": "A-0034"
+    },
+    {
+      "personId": "person-30",
+      "to": "moscow",
+      "from": null,
+      "date": null,
+      "status": "family",
+      "basis": "Город по семейной анкете. Дата переезда неизвестна.",
+      "sourceId": "A-0034"
     }
   ]
 }
