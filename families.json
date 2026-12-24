@@ -161,8 +161,6 @@
       "childIds": [
         "person-47",
         "person-51",
-        "person-52",
-        "person-53",
         "person-63",
         "person-64"
       ],
@@ -234,43 +232,6 @@
       ],
       "childIds": [
         "person-83"
-      ],
-      "status": "family"
-    },
-    {
-      "id": "family-20",
-      "partnerIds": [
-        "person-75"
-      ],
-      "childIds": [
-        "person-84"
-      ],
-      "status": "family"
-    },
-    {
-      "id": "family-21",
-      "partnerIds": [
-        "person-76"
-      ],
-      "childIds": [
-        "person-85",
-        "person-86",
-        "person-87",
-        "person-88",
-        "person-89"
-      ],
-      "status": "family"
-    },
-    {
-      "id": "family-22",
-      "partnerIds": [
-        "person-84"
-      ],
-      "childIds": [
-        "person-90",
-        "person-91",
-        "person-92",
-        "person-93"
       ],
       "status": "family"
     }
