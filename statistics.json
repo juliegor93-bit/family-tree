@@ -463,7 +463,9 @@
         "basis": "list",
         "sourceIds": [
           "A-0018",
-          "A-0020"
+          "A-0020",
+          "A-0044",
+          "A-0044"
         ],
         "personId": "person-23"
       },
@@ -736,18 +738,19 @@
       },
       {
         "generation": 4,
-        "name": "Тихонова Акилина Потаповна",
+        "name": "Тихонова Акулина Потаповна",
         "relation": "прапрабабушка",
-        "children": 4,
+        "children": 6,
         "basis": "minimum",
         "sourceIds": [
           "A-0026",
           "A-0027",
           "A-0028",
-          "A-0029"
+          "A-0029",
+          "A-0044"
         ],
         "personId": "person-50",
-        "note": "Четыре рождения найдены в метрических книгах. Остальные дети могут быть ещё не найдены."
+        "note": "Четыре рождения в метриках. Александр и Аграфина названы Юлией. Полный состав семьи неизвестен."
       },
       {
         "generation": 3,
@@ -801,6 +804,17 @@
           "A-0032"
         ],
         "personId": "person-57"
+      },
+      {
+        "generation": 3,
+        "name": "Тихонова Аграфина",
+        "relation": "сестра прадеда",
+        "children": 3,
+        "basis": "list",
+        "sourceIds": [
+          "A-0044"
+        ],
+        "personId": "person-64"
       }
     ],
     "generations": [
@@ -831,11 +845,11 @@
       {
         "generation": 3,
         "label": "Поколение прабабушек",
-        "women": 4,
-        "included": 3,
-        "children": 24,
-        "average": 8.0,
-        "threePlus": 3,
+        "women": 5,
+        "included": 4,
+        "children": 27,
+        "average": 6.75,
+        "threePlus": 4,
         "minOnly": 0,
         "unknown": 1,
         "diedInChildhood": 0
