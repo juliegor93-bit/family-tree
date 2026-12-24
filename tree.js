@@ -9,7 +9,7 @@ function renderAvatar(element,person){
  if(person.photo.crop){const c=person.photo.crop;picture.style.width=c.width/c.size*100+'%';picture.style.height=c.height/c.size*100+'%';picture.style.left=-c.x/c.size*100+'%';picture.style.top=-c.y/c.size*100+'%';}
  picture.addEventListener('error',()=>picture.remove());element.append(picture);
 }
-async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-portraits-1');if(!result.ok)throw Error(name);return result.json();}
+async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-album-2');if(!result.ok)throw Error(name);return result.json();}
 async function buildTree(){
  const [personData,familyData]=await Promise.all([treeLoad('persons.json'),treeLoad('families.json')]);
  const people=personData.persons,families=familyData.families,byId=new Map(people.map(person=>[person.id,person]));
