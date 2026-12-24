@@ -1330,6 +1330,21 @@
       "status": "reviewed",
       "evidenceStatus": "primary",
       "notes": "Автор указан как педагог школы № 94 Тольятти."
+    },
+    {
+      "id": "A-0044",
+      "title": "Уточнение родства в семьях Тихоновых и Дементьевых",
+      "authorOrOrganization": "Юлия Егорова",
+      "documentDate": null,
+      "url": null,
+      "archiveReference": null,
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-24",
+      "type": "family testimony",
+      "availability": "Семейный архив",
+      "status": "reviewed",
+      "evidenceStatus": "family",
+      "notes": "Старшинство детей Елизаветы. Отец Евдокии и его братья и сёстры. Семьи Александра и Аграфины."
     }
   ]
 }
