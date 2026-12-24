@@ -51,29 +51,30 @@ body > .hero { padding-block: 32px 16px; flex-wrap: wrap }
   width: 146px;
   height: 96px;
   display: flex;
-  gap: 6px;
+  gap: 4px;
   align-items: flex-start;
-  padding: 8px 6px;
+  padding: 4px;
   border: 1px solid var(--line);
   background: var(--white);
   text-align: left;
   overflow: hidden;
   line-height: 1.25;
 }
-.graph-card .avatar { width: 26px; flex: none; height: 28px; font-size: 11px }
-.graph-card .avatar.has-portrait { width: 30px; height: 32px }
+.graph-card .person-name { overflow-wrap: anywhere }
+.graph-card .avatar { width: 24px; flex: none; height: 26px; font-size: 11px }
+.graph-card .avatar.has-portrait { width: 28px; height: 30px }
 .avatar.has-portrait { overflow: hidden; position: relative }
 .avatar.has-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; max-width: none; max-height: none }
 .person-name { flex: 1; min-width: 0 }
-.person-name b { display: block; font-size: 12px; font-weight: 600 }
-.person-name span, .person-name small { display: block; color: var(--muted); font-size: 10px; margin-top: 4px }
+.person-name b { display: block; font-size: 12px; font-weight: 600; line-height: 1.16 }
+.person-name span, .person-name small { display: block; color: var(--muted); font-size: 10px; margin-top: 2px; line-height: 1.2 }
 .graph-card.direct { background: var(--info) }
 .graph-card.direct .avatar { background: var(--white) }
 .graph-card.candidate { border: 2px dashed var(--muted) }
 .graph-card.me { background: var(--selected); border-color: var(--link) }
 .graph-card.me .avatar { background: var(--link); color: var(--white) }
 .graph-card:hover { border-color: var(--link); text-decoration: underline }
-.graph-card.selected { border: 2px solid var(--link); padding: 7px 5px }
+.graph-card.selected { border: 2px solid var(--link); padding: 3px }
 .graph-card:focus-visible { outline-offset: 1px }
 .panel { position: sticky; top: 12px; background: var(--white) }
 .panel-top { background: var(--paper); border-bottom: 1px solid var(--line); padding: 16px }
