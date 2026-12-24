@@ -1345,6 +1345,21 @@
       "status": "reviewed",
       "evidenceStatus": "family",
       "notes": "Старшинство детей Елизаветы. Отец Евдокии и его братья и сёстры. Семьи Александра и Аграфины."
+    },
+    {
+      "id": "A-0045",
+      "title": "Уточнение состава семьи Тихоновых и Дементьевых",
+      "authorOrOrganization": "Юлия Егорова",
+      "documentDate": null,
+      "url": null,
+      "archiveReference": null,
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-24",
+      "type": "family testimony",
+      "availability": "Семейный архив",
+      "status": "reviewed",
+      "evidenceStatus": "family",
+      "notes": "Список детей, братьев и сестёр по уточнению Юлии."
     }
   ]
 }
