@@ -9,7 +9,7 @@ function renderAvatar(element,person){
  if(person.photo.crop){const c=person.photo.crop;picture.style.width=c.width/c.size*100+'%';picture.style.height=c.height/c.size*100+'%';picture.style.left=-c.x/c.size*100+'%';picture.style.top=-c.y/c.size*100+'%';}
  picture.addEventListener('error',()=>picture.remove());element.append(picture);
 }
-async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-album-6');if(!result.ok)throw Error(name);return result.json();}
+async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-album-7');if(!result.ok)throw Error(name);return result.json();}
 async function buildTree(){
  const [personData,familyData]=await Promise.all([treeLoad('persons.json'),treeLoad('families.json')]);
  const people=personData.persons,families=familyData.families,byId=new Map(people.map(person=>[person.id,person]));
@@ -42,16 +42,20 @@ async function buildTree(){
  for(const f of families){
   const parents=f.partnerIds.map(id=>pos.get(id)).filter(Boolean),kids=f.childIds.map(id=>pos.get(id)).filter(Boolean);if(!parents.length||!kids.length)continue;
   if(parents.length===2&&parents[0].y===parents[1].y){const [a,b]=[...parents].sort((a,b)=>a.x-b.x);paths.push(`<path class="marriage" d="M ${a.x+146} ${a.y+48} H ${b.x}"/>`);}
-  const cx=parents.reduce((sum,p)=>sum+p.x+73,0)/parents.length,py=parents[0].y;const sy=py+(parents.length===2?48:96),mid=f.id==="family-8"?py+105:f.id==="family-9"?py+133:(py+96+Math.min(...kids.map(k=>k.y)))/2,kx=kids.map(k=>k.x+73);const lo=Math.min(cx,...kx),hi=Math.max(cx,...kx);if(f.id==='family-9'){
+  const cx=parents.reduce((sum,p)=>sum+p.x+73,0)/parents.length,py=parents[0].y;const sy=py+(parents.length===2?48:96),mid=f.id==="family-8"?py+105:f.id==="family-9"?py+133:f.id==="family-12"?py+110:f.id==="family-11"?py+109:(py+96+Math.min(...kids.map(k=>k.y)))/2,kx=kids.map(k=>k.x+73);const lo=Math.min(cx,...kx),hi=Math.max(cx,...kx);if(f.id==='family-9'||f.id==='family-18'){
    // Keep the crossing with the Egorov branch visible.
-   paths.push(`<path stroke="#eee" stroke-width="7" d="M ${cx} ${py+99} v 13"/>`);
+   paths.push(`<path stroke="#F8F9FA" stroke-width="8" d="M ${cx} ${py+99} v 18"/>`);
   }
   paths.push(`<path class="descent ${f.status==='hypothesis'?'dashed':''}" d="M ${cx} ${sy} V ${mid} M ${lo} ${mid} H ${hi}${kids.map((k,i)=>` M ${kx[i]} ${mid} V ${k.y}`).join('')}"/>`);
  }
  const familyLabel=id=>{
   const family=families.find(f=>f.childIds.includes(id));
   if(!family)return (familyData.siblingGroups??[]).some(group=>group.includes(id))?'Дементьевы':'';
-  if(family.id==='family-9')return 'По старшинству · '+(family.childIds.indexOf(id)+1);
+  if(family.id==='family-9')return 'Елизавета · '+(family.childIds.indexOf(id)+1);
+  if(family.id==='family-11')return 'Фёдор и Евдокия';
+  if(family.id==='family-12')return 'Алексей и Акулина';
+  if(family.id==='family-16')return 'Дети Александра';
+  if(family.id==='family-17')return 'Дети Аграфины';
   if(family.partnerIds.length!==1)return '';
   const parent=byId.get(family.partnerIds[0]);
   return family.id==='family-15'?'Дети Марии':family.id==='family-18'?'Дочь Фёдора':parent.name.split(' ').slice(0,2).join(' ');
