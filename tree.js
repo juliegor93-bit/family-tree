@@ -9,7 +9,7 @@ function renderAvatar(element,person){
  if(person.photo.crop){const c=person.photo.crop;picture.style.width=c.width/c.size*100+'%';picture.style.height=c.height/c.size*100+'%';picture.style.left=-c.x/c.size*100+'%';picture.style.top=-c.y/c.size*100+'%';}
  picture.addEventListener('error',()=>picture.remove());element.append(picture);
 }
-async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-album-5');if(!result.ok)throw Error(name);return result.json();}
+async function treeLoad(name){if(location.protocol==='file:'&&window.offlineData?.[name])return window.offlineData[name];const result=await fetch(name+'?v=family-album-6');if(!result.ok)throw Error(name);return result.json();}
 async function buildTree(){
  const [personData,familyData]=await Promise.all([treeLoad('persons.json'),treeLoad('families.json')]);
  const people=personData.persons,families=familyData.families,byId=new Map(people.map(person=>[person.id,person]));
@@ -32,14 +32,33 @@ async function buildTree(){
  const width=Math.max(3800,...[...pos.values()].map(p=>p.x+185)),height=Math.max(915,...[...pos.values()].map(p=>p.y+130));
  graph.style.width=width+'px';graph.style.height=height+'px';
  const paths=[];
+ // A shared line joins siblings whose parents are unknown.
+ for(const group of familyData.siblingGroups??[]){
+  const siblings=group.map(id=>pos.get(id));
+  const xs=siblings.map(card=>card.x+73);
+  const y=siblings[0].y-20;
+  paths.push(`<path class="descent" d="M ${Math.min(...xs)} ${y} H ${Math.max(...xs)}${xs.map(x=>` M ${x} ${y} v 20`).join('')}"/>`);
+ }
  for(const f of families){
   const parents=f.partnerIds.map(id=>pos.get(id)).filter(Boolean),kids=f.childIds.map(id=>pos.get(id)).filter(Boolean);if(!parents.length||!kids.length)continue;
   if(parents.length===2&&parents[0].y===parents[1].y){const [a,b]=[...parents].sort((a,b)=>a.x-b.x);paths.push(`<path class="marriage" d="M ${a.x+146} ${a.y+48} H ${b.x}"/>`);}
-  const cx=parents.reduce((sum,p)=>sum+p.x+73,0)/parents.length,py=parents[0].y;const sy=py+(parents.length===2?48:96),mid=(py+96+Math.min(...kids.map(k=>k.y)))/2,kx=kids.map(k=>k.x+73);const lo=Math.min(cx,...kx),hi=Math.max(cx,...kx);paths.push(`<path class="descent ${f.status==='hypothesis'?'dashed':''}" d="M ${cx} ${sy} V ${mid} M ${lo} ${mid} H ${hi}${kids.map((k,i)=>` M ${kx[i]} ${mid} V ${k.y}`).join('')}"/>`);
+  const cx=parents.reduce((sum,p)=>sum+p.x+73,0)/parents.length,py=parents[0].y;const sy=py+(parents.length===2?48:96),mid=f.id==="family-8"?py+105:f.id==="family-9"?py+133:(py+96+Math.min(...kids.map(k=>k.y)))/2,kx=kids.map(k=>k.x+73);const lo=Math.min(cx,...kx),hi=Math.max(cx,...kx);if(f.id==='family-9'){
+   // Keep the crossing with the Egorov branch visible.
+   paths.push(`<path stroke="#eee" stroke-width="7" d="M ${cx} ${py+99} v 13"/>`);
+  }
+  paths.push(`<path class="descent ${f.status==='hypothesis'?'dashed':''}" d="M ${cx} ${sy} V ${mid} M ${lo} ${mid} H ${hi}${kids.map((k,i)=>` M ${kx[i]} ${mid} V ${k.y}`).join('')}"/>`);
  }
+ const familyLabel=id=>{
+  const family=families.find(f=>f.childIds.includes(id));
+  if(!family)return (familyData.siblingGroups??[]).some(group=>group.includes(id))?'Дементьевы':'';
+  if(family.id==='family-9')return 'По старшинству · '+(family.childIds.indexOf(id)+1);
+  if(family.partnerIds.length!==1)return '';
+  const parent=byId.get(family.partnerIds[0]);
+  return family.id==='family-15'?'Дети Марии':family.id==='family-18'?'Дочь Фёдора':parent.name.split(' ').slice(0,2).join(' ');
+ };
  const genNames=['Поколение V · более ранние предки','Поколение IV · прапрадеды','Поколение III · прадеды','Поколение II · дедушки, бабушки и их сиблинги','Поколение I · родители, тёти и дяди','Поколение Юлии и Анны'];
  graph.innerHTML=`<svg aria-hidden="true" class="kin-lines" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">${paths.join('')}</svg>${genNames.map((name,i)=>`<div class="gen-graph-label" style="top:${60+i*145+Math.max(0,60-minimumY)-28}px">${familyEsc(name)}</div>`).join('')}`;
- for(const p of people){const box=document.createElement('button');const xy=pos.get(p.id);box.id=p.id;box.className='person-card graph-card'+(p.isMe?' me':p.isDirect?' direct':'')+(p.isCandidate?' candidate':'');box.style.left=xy.x+'px';box.style.top=xy.y+'px';box.setAttribute('aria-label','Карточка '+p.name);box.innerHTML=`<span class="avatar"></span><span class="person-name"><b>${familyEsc(p.name)}</b><span>${familyEsc(p.year)}</span><small>${p.isMe?'Это вы':p.isCandidate?'Кандидат':''}</small></span>`;renderAvatar(box.querySelector('.avatar'),p);graph.append(box);}
+ for(const p of people){const box=document.createElement('button');const xy=pos.get(p.id);box.id=p.id;box.className='person-card graph-card'+(p.isMe?' me':p.isDirect?' direct':'')+(p.isCandidate?' candidate':'');box.style.left=xy.x+'px';box.style.top=xy.y+'px';box.setAttribute('aria-label','Карточка '+p.name);box.innerHTML=`<span class="avatar"></span><span class="person-name"><b>${familyEsc(p.name)}</b><span>${familyEsc(p.year)}</span><small>${p.isMe?'Это вы':p.isCandidate?'Кандидат':familyLabel(p.id)}</small></span>`;renderAvatar(box.querySelector('.avatar'),p);graph.append(box);}
  const cards=[...graph.querySelectorAll('.graph-card')],me=cards.find(c=>byId.get(c.id).isMe);let zoom=.85;
  function show(card){const p=byId.get(card.id);cards.forEach(c=>c.classList.toggle('selected',c===card));for(const [id,value] of Object.entries({pname:p.name,pyear:p.year,pstatus:p.status,pplace:p.place,pdetail:p.notes||p.detail,pjob:p.profession,peducation:p.education,pdeathcause:p.deathcause,psource:p.source||'Семейная схема'})){const e=get(id);if(e)e.textContent=value||'Не установлено';}renderAvatar(get('pavatar'),p);const topic=get('person-history-link');if(topic)topic.href='encyclopedia.html#timeline';}
  const range=get('pan-range'),left=get('pan-left'),right=get('pan-right');function sync(){const limit=Math.max(0,canvas.scrollWidth-canvas.clientWidth);range.max=String(limit);range.value=String(Math.round(canvas.scrollLeft));range.disabled=limit===0;left.disabled=canvas.scrollLeft<1;right.disabled=canvas.scrollLeft>=limit-1;}
