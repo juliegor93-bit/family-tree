@@ -753,14 +753,15 @@
         "generation": 3,
         "name": "Тихонова Евдокия Фёдоровна",
         "relation": "прабабушка",
-        "children": 1,
-        "basis": "minimum",
+        "children": 5,
+        "basis": "list",
         "sourceIds": [
-          "A-0022",
-          "A-0025"
+          "A-0030",
+          "A-0031",
+          "A-0032"
         ],
         "personId": "person-48",
-        "note": "Известна дочь Елизавета. Другие дети пока неизвестны."
+        "note": "Пятеро названы в списке. Рассказ о старших девочках требует проверки."
       },
       {
         "generation": 3,
@@ -773,6 +774,30 @@
         ],
         "personId": "person-53",
         "note": "Найдена запись о рождении. Состав её семьи неизвестен."
+      },
+      {
+        "generation": 2,
+        "name": "Тихонова Мария Фёдоровна",
+        "relation": "сестра бабушки",
+        "children": null,
+        "basis": "unknown",
+        "sourceIds": [
+          "A-0031",
+          "A-0032"
+        ],
+        "personId": "person-55"
+      },
+      {
+        "generation": 2,
+        "name": "Тихонова Зинаида Фёдоровна",
+        "relation": "сестра бабушки",
+        "children": 2,
+        "basis": "list",
+        "sourceIds": [
+          "A-0031",
+          "A-0032"
+        ],
+        "personId": "person-57"
       }
     ],
     "generations": [
@@ -804,24 +829,24 @@
         "generation": 3,
         "label": "Поколение прабабушек",
         "women": 4,
-        "included": 2,
-        "children": 19,
-        "average": 9.5,
-        "threePlus": 2,
-        "minOnly": 1,
+        "included": 3,
+        "children": 24,
+        "average": 8.0,
+        "threePlus": 3,
+        "minOnly": 0,
         "unknown": 1,
         "diedInChildhood": 0
       },
       {
         "generation": 2,
         "label": "Поколение бабушек и двоюродных бабушек",
-        "women": 18,
-        "included": 14,
-        "children": 52,
-        "average": 3.71,
+        "women": 20,
+        "included": 15,
+        "children": 54,
+        "average": 3.6,
         "threePlus": 10,
         "minOnly": 1,
-        "unknown": 2,
+        "unknown": 3,
         "diedInChildhood": 1
       },
       {
