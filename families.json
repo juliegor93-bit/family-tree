@@ -175,16 +175,6 @@
         "person-54"
       ],
       "status": "family"
-    },
-    {
-      "id": "family-14",
-      "partnerIds": [
-        "person-59"
-      ],
-      "childIds": [
-        "person-48"
-      ],
-      "status": "hypothesis"
     }
   ]
 }
