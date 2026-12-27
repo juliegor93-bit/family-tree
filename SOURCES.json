@@ -1360,6 +1360,51 @@
       "status": "reviewed",
       "evidenceStatus": "family",
       "notes": "Список детей, братьев и сестёр по уточнению Юлии."
+    },
+    {
+      "id": "A-0046",
+      "title": "Рассказ об Акулине и рождении Раисы",
+      "authorOrOrganization": "Раиса, дочь Марии Тихоновой",
+      "documentDate": null,
+      "url": null,
+      "archiveReference": null,
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-24",
+      "type": "family testimony",
+      "availability": "Семейный архив",
+      "status": "reviewed",
+      "evidenceStatus": "family",
+      "notes": "Рассказ об Акулине и рождении Раисы"
+    },
+    {
+      "id": "A-0047",
+      "title": "Воспоминания о семье Тихоновых",
+      "authorOrOrganization": "Светлана Ерофеева",
+      "documentDate": null,
+      "url": null,
+      "archiveReference": null,
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-24",
+      "type": "family testimony",
+      "availability": "Семейный архив",
+      "status": "reviewed",
+      "evidenceStatus": "family",
+      "notes": "Воспоминания о семье Тихоновых"
+    },
+    {
+      "id": "land1903",
+      "title": "Угодья в инструкции по межеванию 1903 года",
+      "authorOrOrganization": "Вопросы истории Сибири, вып. 14, с. 158",
+      "documentDate": null,
+      "url": "https://xn----dtbdzdfqbczhet1kob.xn--p1ai/wp-content/uploads/2020/05/voprosy-istorii-Sibiri.pdf#page=158",
+      "archiveReference": null,
+      "pageOrFrame": null,
+      "checkedAt": "2026-12-24",
+      "type": "historical source",
+      "availability": "Открытая публикация",
+      "status": "reviewed",
+      "evidenceStatus": "secondary",
+      "notes": "Пример классификации земель начала XX века."
     }
   ]
 }
